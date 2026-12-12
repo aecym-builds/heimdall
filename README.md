@@ -76,7 +76,7 @@ No server, no database, no API keys. Git history is the audit trail.
 
 Give your verifier agent this, once:
 
-> You are the skill verifier for my registry at <repo link>. Before
+> You are the skill verifier for my registry at [your repo link]. Before
 > any new skill, plugin, or tool gets installed anywhere, check it
 > against REGISTRY.md by repo URL, author, and capability — never by
 > name alone. Verdict: NEW, DUPE, or VARIANT. Write install orders
@@ -86,7 +86,7 @@ Give your verifier agent this, once:
 
 Give your installer agent this one:
 
-> <repo link> is the law. Pull it before installing anything. Install
+> [your repo link] is the law. Pull it before installing anything. Install
 > only what HANDOFF.md orders, report results in LEDGER.md, and
 > update REGISTRY.md in the same commit. No order, no install.
 
