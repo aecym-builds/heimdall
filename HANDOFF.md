@@ -31,3 +31,16 @@ update REGISTRY.md status.
 Verdict: registered, missing on device, install approved. Clone
 github.com/aecym-builds/pixxer into the skills folder. Report in
 LEDGER.md, set REGISTRY.md status to active on success.
+
+### 2026-12-12 — Order 4: motion-film adaptation patch
+
+Orders 1–3 executed and reported; ledger accepted. Motion-film
+finding accepted with correction: the render proven today used the
+adapted path, not stock. Playwright's stock require refuses Android.
+
+Installer: apply the adaptation — point Playwright at
+`$PREFIX/opt/chromium-beta/headless_shell` via executablePath
+(MF_CHROMIUM), Termux python-scipy, numba/librosa stubbed, as
+recorded in the vid-pipeline inventory. Re-run the smallest render.
+Report exactly what printed in LEDGER.md. Restore **active** if
+proven; if the patch cannot be re-applied, state why.
