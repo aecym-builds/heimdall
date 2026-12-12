@@ -68,3 +68,30 @@ fork this pattern:
    registry in the same commit as each successful install.
 
 No server, no database, no API keys. Git history is the audit trail.
+
+### The names are replaceable
+
+Doom and AntiGem are one man's setup. The pattern needs only two
+roles, and any AI can hold either:
+
+- **Warden** — whichever AI you talk to and trust to judge: Muse,
+  ChatGPT, Gemini, a local model. It reads the registry and issues
+  verdicts.
+- **Installer** — whichever agent runs where skills live: OpenCode,
+  Claude Code, Codex, a terminal agent on your phone or PC.
+
+Give your warden AI this standing instruction, once:
+
+> You are the warden of my skill registry at <repo link>. Before any
+> new skill, plugin, or tool gets installed anywhere, check it
+> against REGISTRY.md by repo URL, author, and capability — never by
+> name alone. Verdict: NEW, DUPE, or VARIANT. Write install orders
+> in HANDOFF.md, log every verdict in LEDGER.md, and update the
+> registry when an install succeeds. Nothing installs without your
+> verdict.
+
+Give your installer agent this one:
+
+> <repo link> is the law. Pull it before installing anything. Install
+> only what HANDOFF.md orders, report results in LEDGER.md, and
+> update REGISTRY.md in the same commit. No order, no install.
