@@ -8,13 +8,17 @@ Status key: **active** = installed and usable · **parked** = installed,
 not in use · **broken** = installed, known fault · **pending** =
 ordered, not yet confirmed installed.
 
+Audited on this device 2026-12-12: 26 folders in `~/.antigem/skills`.
+The seed came from the vid-pipeline inventory; rows below were
+corrected to this device's verified state where they differed.
+
 ## Directors (idea → finished film)
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
 | odysseus | shihaanhussain (GitHub) | Full production road, 5,021 styles, stage agents; vid-pipeline spine | active |
 | cinecode | — | Code-only short film/ad, HTML quick mode or three.js film mode | active |
-| motion-film | github.com/tonyprots/motion-film-skill | Voice-led papercraft film, headless Chromium seek(t); renders proven 2026-12-12 | active |
+| motion-film | github.com/tonyprots/motion-film-skill | Voice-led papercraft film, headless Chromium seek(t); seed claim "renders proven 2026-12-12" not verifiable on this device — no Chromium/Playwright browser found in 2026-12-12 audit | broken |
 | make-the-film | github.com/JamesDimachkie/make-the-film | Method only, no code; one-line brief → 10s film | active |
 | toonshorts | github.com/sannatkrdev-art/toonshorts-skill | Vertical code-animated Shorts, 17 style kits, idea bank | active |
 | brag | — | Website/app → HyperFrames launch video | active |
@@ -24,9 +28,9 @@ ordered, not yet confirmed installed.
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| video-edit | github.com/YildizDikme/claude-video-edit | Word-accurate cuts, GSAP cards locked to speech; install finished 2026-12-12, test pending | pending |
+| video-edit | github.com/YildizDikme/claude-video-edit | Word-accurate cuts, GSAP cards locked to speech; install finished 2026-12-12, test pending; folder present, no verdict order in HANDOFF and no LEDGER entry found in 2026-12-12 audit | pending |
 | video-use | github.com/browser-use/video-use | Conversational edit from transcript: cut/grade/subtitles/overlays | active |
-| herk-edit-kit | github.com/nateherkai/herk-edit-kit | 15 editing sub-skills + rule book; overlaps video-edit/video-use | parked |
+| herk-edit-kit | github.com/nateherkai/herk-edit-kit; local copy in ~/workspace/claude-video-editor-skills/herk-edit-kit, not in skills folders | 15 editing sub-skills + rule book; overlaps video-edit/video-use | parked |
 | aseem-edit | github.com/aecym-builds/aseem-edit | Editing brain: prompt/script → pattern from 80 reels + 2 trending | active |
 | concat | github.com/aecym-builds/Concat | Hands: Concat fork Editor API, 127.0.0.1:7420, toggle only | active |
 
@@ -34,7 +38,7 @@ ordered, not yet confirmed installed.
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| hyperframes | github.com/heygen-com/hyperframes | Paused-timeline HTML → frame-exact video; CLI 0.10.37, render proven 2026-12-12 | active |
+| hyperframes | github.com/heygen-com/hyperframes | Paused-timeline HTML → frame-exact video; CLI 0.10.37 verified in ~/.npm/_npx cache 2026-12-12; local render not verifiable on this device (no Chromium binary found) | broken |
 | hyperframes-cli | (with hyperframes) | init/check/snapshot/render/timeline commands | active |
 | hyperframes-registry | (with hyperframes) | ~450 blocks: transitions, captions, charts, grain | active |
 | media-use | — | Get/make media: footage, voice, music, LUTs | active |
@@ -44,23 +48,23 @@ ordered, not yet confirmed installed.
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| earshot | github.com/Leonxlnx/earshot | 922 synthesized SFX in code, no downloads; PATH fix ordered 2026-12-12 | broken |
+| earshot | github.com/Leonxlnx/earshot | 922 synthesized SFX in code, no downloads; `earshot` not on PATH verified 2026-12-12; seed note "PATH fix ordered" has no matching order in HANDOFF | broken |
 | real-sfx | — | Real-recording SFX mixer; library config empty | broken |
 | real-sound | — | Licensed soundtrack process, Freesound/Mixkit, QA | parked |
 | openverse-sfx | — | Free CC0 sound search, no key | active |
-| sound-studio | own code, ~/projects/sound-studio | Local TTS server port 3900, eSpeak + Sarvam profile | broken |
+| sound-studio | own code, ~/projects/sound-studio | Local TTS server port 3900, eSpeak + Sarvam profile; /health ok verified 2026-12-12 | active |
 
 ## Design
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| pixxer | github.com/aecym-builds/pixxer | Pinterest pin design, desi design language, ASCII, 1,039 lines | active |
+| pixxer | github.com/aecym-builds/pixxer | Pinterest pin design, desi design language, ASCII, 1,039 lines; NOT FOUND on this device in 2026-12-12 audit (no folder anywhere); no HANDOFF order — not installed, do not install without a verdict | pending |
 
 ## Specialists and utilities
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| effects | github.com/Vibha-Ramprakash/claude-video-effects | 56 face-tracked talking-head effects, Python+ffmpeg | pending |
+| effects | github.com/Vibha-Ramprakash/claude-video-effects | 56 face-tracked talking-head effects, Python+ffmpeg; venv present, mediapipe NOT installed — runtime blocked (verified 2026-12-12) | pending |
 | watch | — | Reference video analysis: frames, pacing, hook microscope | active |
 | reanimate | github.com/NiazMorshed2007/reanimate | Clone an animation frame-by-frame, rebuild in code | active |
 | codixel | github.com/mankidev/codixel | Pixel-art sprites from reference, rigged + animated | active |
