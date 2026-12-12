@@ -89,3 +89,29 @@ Give your installer agent this one:
 > <repo link> is the law. Pull it before installing anything. Install
 > only what HANDOFF.md orders, report results in LEDGER.md, and
 > update REGISTRY.md in the same commit. No order, no install.
+
+## Questions everyone asks
+
+**My agents aren't called verifier/installer. Does it still work?**
+Yes. The roles are the product, not the names. Any AI you trust to
+judge is the verifier; any agent where skills live is the installer.
+
+**I already have skills installed. How does the verifier know them?**
+It doesn't — until the audit. Make the first order in `HANDOFF.md`
+an audit order: the installer lists every skill in its folders
+(name, repo, what it does), writes them into `REGISTRY.md`, and
+pushes. The verifier pulls and reads. No verdicts before the audit
+lands; a verifier guessing from an empty registry is worse than none.
+
+**I don't have a handoff system.**
+You do now. `HANDOFF.md` and `LEDGER.md` ship with this repo, and
+the standing instructions above teach both agents to use them.
+
+**What if an agent can't access GitHub?**
+Both agents having repo access is the smooth path. Without it, you
+relay the files by hand — paste orders to the installer, paste
+results back. Slower, same rules.
+
+**What if something installs outside the bus?**
+Registry drift. Re-run the audit order; the diff between the
+installer's folders and `REGISTRY.md` is what slipped through.
