@@ -2,6 +2,43 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-12 — Order 2 executed: earshot PATH fix
+
+- No entry point existed on this device (package never installed; only
+  the SKILL.md doc folder). Installed under Order 2 verdict:
+  `pip install --no-deps "earshot @ git+https://github.com/Leonxlnx/earshot"`
+  (wheel built, 33,189,930 bytes) + `pip install soundfile` (0.14.0,
+  cffi built). Deps from Termux: scipy 1.18.1, soxr 1.2.0 (python-soxr),
+  libsndfile present. numba NOT installed (pip warns) — no stub needed,
+  plain-Python fallback verified working.
+- Entry point: `$PREFIX/bin/earshot` on PATH (`command -v earshot` →
+  /data/user/0/ai.antigem/files/usr/bin/earshot). No symlink needed.
+- Smallest test printed exactly:
+  `earshot-test.wav: pop/soft (0.27 s, peak at 0.03 s, -16 LUFS, clean) [pop]`
+  exit 0, valid WAV 0.27 s. REGISTRY.md: earshot broken → active.
+- Listening models (`listen` extra, ~1.1 GB) NOT installed.
+
+## 2026-12-12 — Order 3 executed: pixxer installed
+
+- Cloned github.com/aecym-builds/pixxer (depth 1) into
+  ~/.antigem/skills/pixxer. SKILL.md present. REGISTRY.md updated:
+  pixxer pending → active.
+
+## 2026-12-12 — Order 1 executed: Chromium verification
+
+- Exact path checked: $PREFIX/opt/chromium-beta/headless_shell exists
+  (466 MB ELF arm64). Version printed: `Chromium 160.0.8195.7`.
+- HyperFrames smallest render re-run (hf-render-test, draft):
+  exit 0, "Render complete", test2.mp4 1920×1080, 300 frames,
+  rendered in 25.9s → hyperframes restored to active.
+- motion-film smallest render re-run (init scaffold +
+  `render.mjs --at 0.5`): exit 1, printed
+  "playwright not found from this project. Run: npm i -D playwright &&
+  npx playwright install chromium". Root cause verified separately:
+  `Error: Unsupported platform: android` thrown by playwright-core
+  (computeDefaultCacheDirectory) on require → motion-film stays broken.
+  Binary present; stock renderer blocked on this platform.
+
 ## 2026-12-12 — Installer device audit (no installs)
 
 - Audited `~/.antigem/skills` (26 folders) against the seeded REGISTRY.md.

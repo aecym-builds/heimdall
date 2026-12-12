@@ -18,7 +18,7 @@ corrected to this device's verified state where they differed.
 |---|---|---|---|
 | odysseus | shihaanhussain (GitHub) | Full production road, 5,021 styles, stage agents; vid-pipeline spine | active |
 | cinecode | — | Code-only short film/ad, HTML quick mode or three.js film mode | active |
-| motion-film | github.com/tonyprots/motion-film-skill | Voice-led papercraft film, headless Chromium seek(t); seed claim "renders proven 2026-12-12" not verifiable on this device — no Chromium/Playwright browser found in 2026-12-12 audit | broken |
+| motion-film | github.com/tonyprots/motion-film-skill | Voice-led papercraft film, headless Chromium seek(t); Chromium 160.0.8195.7 present at $PREFIX/opt/chromium-beta/headless_shell (verified 2026-12-12) but stock render.mjs fails on this device: playwright-core throws "Unsupported platform: android"; seed render claim not reproduced via stock path | broken |
 | make-the-film | github.com/JamesDimachkie/make-the-film | Method only, no code; one-line brief → 10s film | active |
 | toonshorts | github.com/sannatkrdev-art/toonshorts-skill | Vertical code-animated Shorts, 17 style kits, idea bank | active |
 | brag | — | Website/app → HyperFrames launch video | active |
@@ -38,7 +38,7 @@ corrected to this device's verified state where they differed.
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| hyperframes | github.com/heygen-com/hyperframes | Paused-timeline HTML → frame-exact video; CLI 0.10.37 verified in ~/.npm/_npx cache 2026-12-12; local render not verifiable on this device (no Chromium binary found) | broken |
+| hyperframes | github.com/heygen-com/hyperframes | Paused-timeline HTML → frame-exact video; CLI 0.10.37 verified in ~/.npm/_npx cache; render re-proven 2026-12-12 on this device with HYPERFRAMES_BROWSER_PATH=$PREFIX/opt/chromium-beta/headless_shell (hf-render-test test2.mp4, 1920×1080, exit 0) | active |
 | hyperframes-cli | (with hyperframes) | init/check/snapshot/render/timeline commands | active |
 | hyperframes-registry | (with hyperframes) | ~450 blocks: transitions, captions, charts, grain | active |
 | media-use | — | Get/make media: footage, voice, music, LUTs | active |
@@ -48,7 +48,7 @@ corrected to this device's verified state where they differed.
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| earshot | github.com/Leonxlnx/earshot | 922 synthesized SFX in code, no downloads; `earshot` not on PATH verified 2026-12-12; seed note "PATH fix ordered" has no matching order in HANDOFF | broken |
+| earshot | github.com/Leonxlnx/earshot | 922 synthesized SFX in code, no downloads; installed 2026-12-12 under HANDOFF Order 2 (pip --no-deps + Termux scipy/soxr + soundfile; numba absent, plain-Python fallback verified); entry point $PREFIX/bin/earshot on PATH; smallest test passed (pop/soft 0.27 s, clean, exit 0) | active |
 | real-sfx | — | Real-recording SFX mixer; library config empty | broken |
 | real-sound | — | Licensed soundtrack process, Freesound/Mixkit, QA | parked |
 | openverse-sfx | — | Free CC0 sound search, no key | active |
@@ -58,7 +58,7 @@ corrected to this device's verified state where they differed.
 
 | Skill | Repo / source | Fingerprint | Status |
 |---|---|---|---|
-| pixxer | github.com/aecym-builds/pixxer | Pinterest pin design, desi design language, ASCII, 1,039 lines; NOT FOUND on this device in 2026-12-12 audit (no folder anywhere); no HANDOFF order — not installed, do not install without a verdict | pending |
+| pixxer | github.com/aecym-builds/pixxer | Pinterest pin design, desi design language, ASCII, 1,039 lines; cloned into ~/.antigem/skills/pixxer 2026-12-12 under HANDOFF Order 3 | active |
 
 ## Specialists and utilities
 
