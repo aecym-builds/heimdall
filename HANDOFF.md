@@ -1,6 +1,6 @@
 # Handoff — install orders
 
-Doom writes orders here. AntiGem pulls, installs only what is named,
+The skill verifier writes orders here. The installer agent pulls, installs only what is named,
 and reports in `LEDGER.md`. No order, no install.
 
 ## Open orders

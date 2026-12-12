@@ -1,6 +1,6 @@
 # Skill Registry
 
-Every skill installed in AntiGem, with the capability fingerprint the
+Every installed skill, with the capability fingerprint the
 warden checks new candidates against. Seeded 2026-12-12 from the
 vid-pipeline inventory audit.
 
