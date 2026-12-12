@@ -2,6 +2,26 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-12 — Order 4 executed: motion-film adaptation patch
+
+- Root cause re-confirmed: playwright-core `computeDefaultCacheDirectory`
+  throws `Unsupported platform: android` unless
+  `PLAYWRIGHT_BROWSERS_PATH` is set (env short-circuits the platform switch).
+- Python side verified on this device, no stubs needed:
+  `~/.cache/motion-film/venv` imports numpy, scipy, soundfile, librosa,
+  numba, PIL — all OK.
+- Patch applied to the local skill copy (uncommitted diff in
+  ~/.antigem/skills/motion-film, 2 files, +9/−2):
+  `scripts/render.mjs` and `scripts/capture.mjs` — default
+  `PLAYWRIGHT_BROWSERS_PATH` to `$TMPDIR/ms-playwright` when unset,
+  `launch({ executablePath: process.env.MF_CHROMIUM || undefined })`,
+  plus `--no-sandbox` when MF_CHROMIUM is set.
+- Smallest render re-run (fresh init scaffold +
+  `MF_CHROMIUM=$PREFIX/opt/chromium-beta/headless_shell node scripts/render.mjs --at 0.5`):
+  exit 0, printed `wrote review/stills/16x9/t0.500.png`
+  (1920×1080, 50,404 bytes; template font-fallback warnings only).
+- REGISTRY.md: motion-film broken → active. Test scaffold cleaned.
+
 ## 2026-12-12 — Order 2 executed: earshot PATH fix
 
 - No entry point existed on this device (package never installed; only

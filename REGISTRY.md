@@ -18,7 +18,7 @@ corrected to this device's verified state where they differed.
 |---|---|---|---|
 | odysseus | shihaanhussain (GitHub) | Full production road, 5,021 styles, stage agents; vid-pipeline spine | active |
 | cinecode | — | Code-only short film/ad, HTML quick mode or three.js film mode | active |
-| motion-film | github.com/tonyprots/motion-film-skill | Voice-led papercraft film, headless Chromium seek(t); Chromium 160.0.8195.7 present at $PREFIX/opt/chromium-beta/headless_shell (verified 2026-12-12) but stock render.mjs fails on this device: playwright-core throws "Unsupported platform: android"; seed render claim not reproduced via stock path | broken |
+| motion-film | github.com/tonyprots/motion-film-skill | Voice-led papercraft film, headless Chromium seek(t); Android adaptation applied 2026-12-12 (HANDOFF Order 4): PLAYWRIGHT_BROWSERS_PATH default + MF_CHROMIUM executablePath at $PREFIX/opt/chromium-beta/headless_shell (Chromium 160.0.8195.7); Python venv deps verified importable (numpy/scipy/soundfile/librosa/numba/PIL); smallest render re-proven exit 0 (1920×1080 still) | active |
 | make-the-film | github.com/JamesDimachkie/make-the-film | Method only, no code; one-line brief → 10s film | active |
 | toonshorts | github.com/sannatkrdev-art/toonshorts-skill | Vertical code-animated Shorts, 17 style kits, idea bank | active |
 | brag | — | Website/app → HyperFrames launch video | active |
