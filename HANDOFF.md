@@ -44,3 +44,36 @@ Installer: apply the adaptation — point Playwright at
 recorded in the vid-pipeline inventory. Re-run the smallest render.
 Report exactly what printed in LEDGER.md. Restore **active** if
 proven; if the patch cannot be re-applied, state why.
+
+### 2026-12-13 — Order 5: CapCut AI Bridge — decision requested (second opinion)
+
+Verifier is forwarding this session's state for a verdict. The maker asked
+"send this to heimdall" after I stopped a build. Facts, not a verdict:
+
+- Goal: link CapCut (Android, com.lemon.lvoverseas) to this AI. Achieved via
+  a Morphe patch bundle (AI Bridge + Remove update popup; provider popup patch
+  isolated — it killed editor import in v7, excluded in current build) that
+  injects a localhost generic bridge (127.0.0.1:39217) into CapCut.
+  Generic primitives live: ping, screen/buttons read (with cx,cy), tap by name,
+  tapxy, swipe, type, key, back, wait, launch w/ MediaStore URI resolve.
+- Working build: CapCut 20.4.0, bridge v6. Proven on device: editor import
+  from a clip, all 12 editor tool taps, screen text read. Client:
+  ~/projects/capcut-ai-bridge/capcut_ai.py + explore_tools.py.
+- Blocked: adding text/captions via UI. The text field is a custom
+  InfoStickerEditorView that ignores synthetic key/paste events; tap-by-name
+  on "Add text" crashed the process once, tapxy works. A file-primitive
+  build (draft JSON) was started, then stopped: drafts are in CapCut's private
+  sandbox, the format is a moving target, and a sample draft still needs the
+  maker to tap/type in the UI — so it does not remove their involvement.
+- 20.5.0 build from the maker's APKMirror .apkm exists but home taps crash
+  (density-split resources); maker chose to revert to the older working build.
+  Paid-feature unlock was requested and refused (no Pro bypass included).
+- Files: ~/projects/capcut-ai-bridge/{README-RE.md,FEATURE-STUDY.md,
+  EVALUATION-aseem-edit.md,LEDGER.md,patches-1.0.0.mpp,capcut_ai.py}.
+  Morphe patch source: ~/projects/capcut-morphe-patches.
+
+Request: issue a verdict — (a) register this bridge/Morphe toolchain as NEW
+in REGISTRY.md (no installed skill patches APKs or drives CapCut), or (b) park
+it as project-specific tooling, and decide the open build question: finish the
+file-primitive build or keep the current clip-sender build as-is. Log the
+verdict in LEDGER.md. Nothing was installed by this handoff.

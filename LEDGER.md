@@ -83,3 +83,9 @@ Newest first. Every warden verdict and every install result lands here.
 - Known overlaps recorded in REGISTRY.md watchlist.
 - Open faults carried over: earshot PATH, real-sfx config,
   sound-studio server, pulupulu CLI. video-edit and effects tests pending.
+
+## 2026-12-13 — Handoff sent: Order 5 (CapCut AI Bridge decision)
+
+- Source: maker's "send this to heimdall" after stopping the file-primitive
+  build. Full state and files in HANDOFF.md Order 5. No install, no verdict
+  issued by the sender; awaiting installer/verifier action.
