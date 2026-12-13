@@ -77,3 +77,9 @@ in REGISTRY.md (no installed skill patches APKs or drives CapCut), or (b) park
 it as project-specific tooling, and decide the open build question: finish the
 file-primitive build or keep the current clip-sender build as-is. Log the
 verdict in LEDGER.md. Nothing was installed by this handoff.
+
+### Order 5 — CLOSED 2026-12-13
+
+Verdict issued in LEDGER.md: registered NEW in REGISTRY.md
+(capcut-ai-bridge, active); keep current build, file-primitive
+build stays stopped.

@@ -33,6 +33,7 @@ corrected to this device's verified state where they differed.
 | herk-edit-kit | github.com/nateherkai/herk-edit-kit; local copy in ~/workspace/claude-video-editor-skills/herk-edit-kit, not in skills folders | 15 editing sub-skills + rule book; overlaps video-edit/video-use | parked |
 | aseem-edit | github.com/aecym-builds/aseem-edit | Editing brain: prompt/script → pattern from 80 reels + 2 trending | active |
 | concat | github.com/aecym-builds/Concat | Hands: Concat fork Editor API, 127.0.0.1:7420, toggle only | active |
+| capcut-ai-bridge | local project ~/projects/capcut-ai-bridge + Morphe patches ~/projects/capcut-morphe-patches | Morphe-patched CapCut 20.4.0, localhost generic bridge 127.0.0.1:39217: ping, screen/buttons read, tap-by-name, tapxy, swipe, type, key, back, wait, launch. Proven on device: editor import, 12 tool taps, screen read. Blocked: text/captions (custom InfoStickerEditorView ignores synthetic input). Registered NEW 2026-12-13 (Order 5 verdict) — no other skill patches APKs or drives CapCut | active |
 
 ## HTML → video engines
 

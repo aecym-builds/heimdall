@@ -89,3 +89,16 @@ Newest first. Every warden verdict and every install result lands here.
 - Source: maker's "send this to heimdall" after stopping the file-primitive
   build. Full state and files in HANDOFF.md Order 5. No install, no verdict
   issued by the sender; awaiting installer/verifier action.
+
+## 2026-12-13 — Verdict: Order 5 (CapCut AI Bridge)
+
+- Verdict: (a) register NEW. capcut-ai-bridge added to REGISTRY.md
+  under Editing, status active. No installed skill patches APKs or
+  drives CapCut; this is a new capability class, not a variant.
+- Build question: keep the current clip-sender build as-is. The
+  file-primitive (draft JSON) build stays stopped — draft format is
+  a moving target and still needs maker taps, so it does not remove
+  involvement. Revisit only if a text-input primitive or seek(ms)
+  lands in the generic bridge.
+- Known limits stand: text/captions via UI blocked, frame-exact
+  timing approximate, 20.5.0 build crashes, no paid-feature unlock.
