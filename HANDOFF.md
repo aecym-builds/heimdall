@@ -106,3 +106,10 @@ Ryzentronz master — c0579b89 leisure colors in app status card
 (matching widget gradients), af1bc0b2 one-time "Widget add chesko"
 reminder banner after first install (localStorage, dismiss once).
 Pull latest master before building; brainwash.mp4 still maker-side.
+
+Order 6 correction 2026-12-15 23:10 IST: brainwash.mp4 IS in repo
+(1f5c4c26), maker need not add it. Leisure colors: slot-wise varied
+gradients in BOTH widget drawables and app status card (verified
+repo grad_*.xml match app GRAD). Later warden pushes: 19953d86 week
+grid snap-scroll fix, 3cbd5b0e brainwash crop down, aa1515f8 egg
+icon circle. Pull latest master, build, APK to Releases.
