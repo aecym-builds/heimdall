@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Maker fix: brainwash gap + play-icon flash, rebuilt + released
+
+- Maker report (screenshot): small gap around header video; play
+  icon flashes on app open although video autoplays.
+- Fix in Ryzentronz d3585a2: video now in a wrapper box
+  (overflow hidden, video/poster absolute inset-0, no border on
+  the video element itself — the border was insetting the video
+  and showing the red background as a gap). Added
+  brainwash_poster.jpg (first-frame, 26 KB) as poster + cover
+  image; video stays visibility:hidden until canplay/playing,
+  so WebView's play overlay is never seen on open.
+- Rebuilt: Ryzentronz.apk 4,680,286 bytes, apksigner verify OK,
+  poster verified in assets. Release asset refreshed:
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Order 6 update executed: security + square video + Unity footer build
 
 - Pulled heimdall 456b45f (Order 6 update 23:31) and Ryzentronz
