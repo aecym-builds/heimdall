@@ -119,3 +119,8 @@ video. Warden pushed 0efb37ff video contain (full head, no crop) and
 placement shifted toward center. Maker is sending a NEW video file;
 use that one (replace brainwash.mp4, muted, compressed) when it
 arrives. Then pull latest, build, APK to Releases.
+
+Order 6 update 2026-12-15 23:27 IST: maker sent NEW brainwash video.
+Warden prepared square muted version: 480x480, 553 KB, no audio,
+file name brainwash.mp4 (maker has it from chat). Replace repo
+brainwash.mp4 with this file, pull latest master, build, release.
