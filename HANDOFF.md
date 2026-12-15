@@ -83,3 +83,20 @@ verdict in LEDGER.md. Nothing was installed by this handoff.
 Verdict issued in LEDGER.md: registered NEW in REGISTRY.md
 (capcut-ai-bridge, active); keep current build, file-primitive
 build stays stopped.
+
+### Order 6 — Ryzentronz APK build + release (2026-12-15)
+
+Maker's timetable widget app: github.com/aecym-builds/Ryzentronz (Java
+WebView app + home-screen widget, master). Warden pushed UI polish
+2026-12-15 (commit 0f791195): brain-wash animation in app header
+(muted loop, pauses in background), 7 day pills fit, week grid fits
+without cut, class cards show time, status card shows leisure line.
+
+Pending, installer side:
+1. brainwash.mp4 (381 KB, muted, 360p) is NOT in the repo yet — warden
+   cannot push binary. Maker has the file; add it to repo root.
+   build.sh already copies it into assets.
+2. Pull latest master, run build.sh, verify APK installs and widget
+   updates only at slot boundaries.
+3. Upload the APK to GitHub Releases of aecym-builds/Ryzentronz.
+4. Report release link + battery check in LEDGER.md.
