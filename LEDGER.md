@@ -2,6 +2,15 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-16 — Maker tweak: footer sub-line added, rebuilt + released
+
+- Added "issues/ideas unte text me 😉" directly below the
+  "<s>Unity</s> is strength" footer in the app (Ryzentronz
+  47ddec8, pushed).
+- Rebuilt + verified; release asset refreshed (v1.2 --clobber):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Maker fix: brainwash black-bar gap removed, rebuilt + released
 
 - Maker screenshot showed a black strip at the top of the header
