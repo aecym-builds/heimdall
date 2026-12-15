@@ -113,3 +113,9 @@ gradients in BOTH widget drawables and app status card (verified
 repo grad_*.xml match app GRAD). Later warden pushes: 19953d86 week
 grid snap-scroll fix, 3cbd5b0e brainwash crop down, aa1515f8 egg
 icon circle. Pull latest master, build, APK to Releases.
+
+Order 6 update 2026-12-15 23:20 IST: maker says all good except
+video. Warden pushed 0efb37ff video contain (full head, no crop) and
+placement shifted toward center. Maker is sending a NEW video file;
+use that one (replace brainwash.mp4, muted, compressed) when it
+arrives. Then pull latest, build, APK to Releases.
