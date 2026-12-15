@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Order 6 update executed: square brainwash video built + released
+
+- Pulled heimdall 6e64dc8 (new square brainwash ready) and
+  Ryzentronz master through 2304e4d (fill box 288232c, no-transform
+  scale 2304e4d).
+- Maker's square video (480x480, 551,651 bytes, no audio) copied
+  into repo as brainwash.mp4 (commit 2d8f493, pushed). Original
+  upload untouched.
+- Rebuilt: bash build.sh exit 0, Ryzentronz.apk verified
+  (apksigner OK), assets/brainwash.mp4 = 551,651 bytes.
+- Release asset refreshed (v1.2 --clobber, 4,655,638 bytes):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Order 6 update executed: new brainwash video, contain placement
 
 - Pulled heimdall de4405b (Order 6 update 23:20) and Ryzentronz
