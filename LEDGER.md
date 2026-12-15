@@ -2,6 +2,18 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Maker idea: time-synced greeting header, built + released
+
+- App header now syncs with time of day (maker's idea):
+  5AM-12PM "Subodayam Ryzentronz", 12-5PM "Subha Madhyanam
+  Ryzentronz", 5-9PM "Subha Sayantram Ryzentronz", 9PM-5AM
+  "Subha Rathri Ryzentronz". Computed in render() from current
+  time; no timers added.
+- Ryzentronz commit 0598170 pushed; APK rebuilt + verified,
+  release asset refreshed (v1.2 --clobber):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Maker fix: brainwash gap + play-icon flash, rebuilt + released
 
 - Maker report (screenshot): small gap around header video; play
