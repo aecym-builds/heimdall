@@ -2,6 +2,19 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Order 6 update executed: security + square video + Unity footer build
+
+- Pulled heimdall 456b45f (Order 6 update 23:31) and Ryzentronz
+  master d3f43b5 (footer: <s>Unity</s> is strength), on top of
+  security hardening 9e96637, brainwash fill/square 288232c/
+  2304e4d0, and the maker's square muted brainwash.mp4
+  (480x480, 551,651 bytes, already in repo as 2d8f493).
+- Rebuilt: bash build.sh exit 0, Ryzentronz.apk apksigner verify
+  OK; footer text verified inside assets/index.html.
+- Release asset refreshed (v1.2 --clobber):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Order 6 update executed: square brainwash video built + released
 
 - Pulled heimdall 6e64dc8 (new square brainwash ready) and
