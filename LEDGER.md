@@ -2,6 +2,34 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Order 6 executed: Ryzentronz APK build + release
+
+- Pulled latest master (incl. warden UI polish 0f79119 + leisure
+  status colors c0579b8).
+- brainwash.mp4: maker supplied it on device this session (381,326
+  bytes); copied to repo root and committed (1f5c4c2). Build includes
+  it at assets/brainwash.mp4. Build script also made tolerant if the
+  file is absent (warns instead of failing).
+- Leisure gradients: maker ordered sunset orange for all leisure
+  hours — applied in widget (all leisure keys → grad_rest
+  #F59E0B→#EF4444) and app status card (all GRAD entries sunset).
+- Build: bash build.sh exit 0, Ryzentronz.apk 4.3 MB;
+  apksigner verify OK (v2/v3), same cert as previous release build
+  (SHA-256 dd763edf…e97b2), versionCode 3 / 1.2.
+- Widget boundary check: Schedule logic test printed correct
+  messages at all leisure/custom/Sunday boundaries; widget word
+  updates only via one-shot alarm at the next boundary, time via
+  system TextClock (no polling).
+- Battery check: no looping CSS/WebP animations; only the header
+  brainwash video, paused on visibilitychange hidden and via
+  WebView onPause. Widget: TextClock + boundary alarm only,
+  30-min system update fallback. No per-minute wake-ups.
+- Release: https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  (asset Ryzentronz.apk uploaded). APK also copied to
+  /sdcard/Download/Ryzentronz.apk on device.
+- Source pushed to Ryzentronz master (1f5c4c2). Keystore and APKs
+  gitignored, not committed.
+
 ## 2026-12-12 — Order 4 executed: motion-film adaptation patch
 
 - Root cause re-confirmed: playwright-core `computeDefaultCacheDirectory`
