@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Order 6 update executed: new brainwash video, contain placement
+
+- Pulled heimdall de4405b (Order 6 update 23:20) and Ryzentronz
+  master through 0efb37ff (video contain, full head, centre
+  placement 0cc9769) plus security hardening 9e96637.
+- Maker-supplied new video used as brainwash.mp4: original left
+  untouched; repo copy prepared muted (audio stripped) and
+  compressed to 360x648, 387,976 bytes. Committed 50065b4.
+- Rebuilt after hardening pull: bash build.sh exit 0,
+  Ryzentronz.apk 4,491,797 bytes, apksigner verify OK.
+- Release asset refreshed (v1.2 --clobber):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Order 6 correction executed: varied leisure colors, latest pushes built
 
 - Pulled heimdall 685c4fe (Order 6 correction 23:10) and Ryzentronz
