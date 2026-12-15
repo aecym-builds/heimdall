@@ -2,6 +2,23 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Order 6 correction executed: varied leisure colors, latest pushes built
+
+- Pulled heimdall 685c4fe (Order 6 correction 23:10) and Ryzentronz
+  master through aa1515f8 (week-grid snap-scroll 19953d86, brainwash
+  crop 3cbd5b0e, egg circle aa1515f8).
+- brainwash.mp4 confirmed already in repo (1f5c4c26) — no maker
+  action needed.
+- Leisure colors: verified app GRAD == widget grad_*.xml (slot-wise
+  varied). Widget Java still forced all-leisure sunset orange from
+  the installer's earlier build; restored per-slot mapping in
+  ClassWidget.bgFor so widget drawables are actually used
+  (commit c4c7871, pushed).
+- Rebuilt: bash build.sh exit 0, Ryzentronz.apk verified (apksigner
+  OK, same cert), copied to /sdcard/Download/Ryzentronz.apk.
+- Release asset refreshed: gh release upload v1.2 --clobber.
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+
 ## 2026-12-15 — Order 6 update executed: banner build + release refresh
 
 - Pulled Ryzentronz master af1bc0b2 (one-time "Widget add chesko"
