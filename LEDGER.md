@@ -2,6 +2,21 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Maker fix: brainwash black-bar gap removed, rebuilt + released
+
+- Maker screenshot showed a black strip at the top of the header
+  video box. Root cause in the source file, not CSS: square
+  brainwash.mp4 has a ~22px black bar across the top of every
+  frame (cropdetect crop=480:458:0:22).
+- Fix: re-encoded repo brainwash.mp4 cropped (480:458:0:22) and
+  restretched to 480x480 (no bars, no colour mismatch), muted;
+  regenerated brainwash_poster.jpg from the fixed video.
+  Commit ed9c142 pushed.
+- Rebuilt: Ryzentronz.apk 4,905,567 bytes, apksigner verify OK.
+  Release asset refreshed (v1.2 --clobber):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+  APK also in /sdcard/Download/Ryzentronz.apk.
+
 ## 2026-12-15 — Maker idea: time-synced greeting header, built + released
 
 - App header now syncs with time of day (maker's idea):
