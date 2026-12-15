@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-15 — Order 6 update executed: banner build + release refresh
+
+- Pulled Ryzentronz master af1bc0b2 (one-time "Widget add chesko"
+  reminder banner after first install) on top of the sunset-orange
+  leisure build (1f5c4c2, brainwash.mp4 included).
+- Rebuilt with build.sh: exit 0, Ryzentronz.apk 4.3 MB (4,483,600
+  bytes with brainwash.mp4), apksigner verify OK, same signing
+  cert as v1.2.
+- Release asset replaced: gh release upload v1.2 --clobber.
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v1.2
+- APK also copied to /sdcard/Download/Ryzentronz.apk.
+- No source changes needed from installer side this round (warden
+  commits pulled clean, fast-forward).
+
 ## 2026-12-15 — Order 6 executed: Ryzentronz APK build + release
 
 - Pulled latest master (incl. warden UI polish 0f79119 + leisure
