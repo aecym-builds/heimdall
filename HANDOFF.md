@@ -100,3 +100,9 @@ Pending, installer side:
    updates only at slot boundaries.
 3. Upload the APK to GitHub Releases of aecym-builds/Ryzentronz.
 4. Report release link + battery check in LEDGER.md.
+
+Order 6 update 2026-12-15 22:57 IST: two more warden pushes to
+Ryzentronz master — c0579b89 leisure colors in app status card
+(matching widget gradients), af1bc0b2 one-time "Widget add chesko"
+reminder banner after first install (localStorage, dismiss once).
+Pull latest master before building; brainwash.mp4 still maker-side.
