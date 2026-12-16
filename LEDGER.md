@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-16 — Maker request: PWA route for iPhone, hosted on GitHub Pages
+
+- Added PWA support to Ryzentronz (ff139d8): manifest.webmanifest,
+  icons (192/512/maskable/apple-touch 180), offline service worker
+  (sw.js, cache-first, range requests bypassed for video), iOS
+  apple-mobile-web-app meta tags. SW registration guarded to
+  http(s) so the Android WebView build is unaffected.
+- Android APK rebuilt + verified (PWA assets bundled), release
+  v1.2 asset refreshed; APK also in /sdcard/Download.
+- GitHub Pages enabled (master, root, HTTPS enforced):
+  https://aecym-builds.github.io/Ryzentronz/
+  Verified live: index 200, manifest 200. iPhone install path:
+  Safari -> Share -> Add to Home Screen (standalone, offline).
+  No native home-screen widget on iOS via PWA (WidgetKit needs a
+  native build + Apple Developer signing).
+
 ## 2026-12-16 — Maker tweak: footer sub-line added, rebuilt + released
 
 - Added "issues/ideas unte text me 😉" directly below the
