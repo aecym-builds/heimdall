@@ -223,3 +223,9 @@ Order 17 COMPLETE: pull latest Tester. POST_NOTIFICATIONS request on
 install AND reminder set. Update check on app open: new version prompt
 + notification, tap downloads APK (not silent). Smooth nav, no tap
 rectangles. All prior rules. Proof or no release.
+Order 18 COMPLETE: pull latest Tester+main. Permission 1st open.
+Welcome setup once persistent. Reminder notification app closed.
+Main: remove tester code/text, download symbol beside brainwash,
+tap=update check; update=new version show + notification, tap
+downloads APK install prompt; no update exact: Nenu inka bunk kotaledhu
+All prior rules. Proof or no release.
