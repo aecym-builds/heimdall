@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker feedback: animated festival videos in tester (not just colors)
+
+- Maker: "not just ui color I need an animated video" + brain
+  video shall stay in the same place for all seasons.
+- Generated 23 muted looping festival background videos locally
+  (480x480, ~900 KB total: fireworks, embers, kites, leaves,
+  tricolor waves, stars, Holi blobs, rain, petals, sparks, snow,
+  flowers...) into RyzentronzTester/fest/.
+- Tester app: fixed full-screen <video id=festBg> behind the UI
+  (opacity .55 over the festival gradient, dark app backdrop for
+  readability), switches per festival date, pauses on hidden.
+  Header forced nowrap so brainwash stays fixed top-right.
+- Commit 4137243 pushed; APK 6,005,466 bytes verified, release
+  asset refreshed:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+  Public app unchanged.
+
 ## 2026-12-17 — Maker request: Ryzentronz Tester app built + released
 
 - New separate tester app (maker-approved plan): package
