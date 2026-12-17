@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 7 executed: pixel festivals build released (login restored)
+
+- Pulled heimdall 1f5cd90 (Order 7: pull 142ddba pixel particles +
+  6bf671c festival contrast, build, picker verify, release).
+- Note: 6bf671c's index.html was based on the pre-login file and
+  dropped the maker's first-run login (name + batch A-D). Restored
+  login on top of latest master (4323411): overlay with 92-name
+  roster suggestions, required batch pills, Dr. header + Batch
+  tag, switch-user button. Pixel canvas + contrast panel kept.
+- Rebuilt: RyzentronzTester.apk apksigner verify OK; picker and
+  login verified inside assets/index.html (pixFx, loginOverlay,
+  festPicker present). Christmas snow / Diwali burst paths are
+  the warden pixel canvas keyed by festival date.
+- Release asset refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+  Public Ryzentronz unchanged.
+
 ## 2026-12-17 — Maker feature: tester first-run login (name + batch), built + released
 
 - Maker pointed out the tester missed the planned login: first-run
