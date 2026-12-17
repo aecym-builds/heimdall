@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker feature: tester first-run login (name + batch), built + released
+
+- Maker pointed out the tester missed the planned login: first-run
+  dialog now has ONLY "Enter your name" with suggestions from the
+  92-name roster (maker list + Naga Lakshmi K #92, numbers
+  stripped, spacing/casing cleaned), and below it a required
+  batch choice A/B/C/D. Any name accepted (roster match uses
+  canonical spelling); stored in localStorage.
+- Header: greeting title replaced by "Dr. <name>" with a small
+  "Batch X" tag; ⇄ button by the egg logs out / switches user.
+- Merged over warden pixel-particle festival canvas (142ddba)
+  with a CSS-only conflict resolved keeping both. Commit
+  d81f63c pushed; APK rebuilt + verified (6,009,562 bytes),
+  release refreshed:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+  Public app unchanged (login not yet in public build).
+
 ## 2026-12-17 — Maker bug: tester festival video not playing, fixed + released
 
 - Maker report: animated festival background video does not play
