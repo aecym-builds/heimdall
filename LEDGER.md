@@ -2,6 +2,25 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker bug: first-launch black screen + login box, fixed
+
+- Maker report: on first open, tapping shows the name box and then a
+  black screen; the entry animation never plays. Diagnosis: the
+  login overlay (z-index 200) was displayed at the same moment as
+  the entry splash (z-index 300), so the splash never had a clean
+  run and a tap landed on the login box; after the splash died the
+  user was left on a black login screen with no animation replay.
+- Fix (tester 7bd90a1): login overlay starts hidden; splash always
+  plays its full 2s (or skip by tap) and only then reveals the
+  login box via a pending flag; splash now consistently above all
+  overlays. Verified with headless Chromium + CDP: page renders
+  (content ~9 KB, no exceptions), splash hides after 2s, brand
+  text correct; the 404s in the harness were only the PWA manifest
+  missing from the test server, not an app fault.
+- Rebuilt + verified; release refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Maker tweak: star button is the app logo itself (tester)
 
 - ★R text glyph in the header star (reminders) button replaced
