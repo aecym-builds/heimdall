@@ -159,3 +159,6 @@ Rebuild APK, release, LEDGER.
    scenes only on festival days): small circle head, 1-line greeting,
    tester panel collapsible, full-width cards, teacher names no wrap.
 Build Tester APK, release, LEDGER report with proof.
+Order 8 add: app name in HELIO-style glowing serif font (cream letters,
+orange-red glow, star accents). Greeting colour by time: Subha
+Madhyanam warm amber, morning gold, evening orange-pink, night violet.
