@@ -2,6 +2,32 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 8 fix2 executed: name in greeting, no clock, star reminders, egg footer, exact entry
+
+- Pulled heimdall c2d1ce2 (Order 8 fix2). Applied on the current
+  tester (single-column, Sir/Madam retained):
+  - Entered name shows in greeting again:
+    "Subha Sayantram, Dr. Aseem Ahmad" (DOM-verified via CDP:
+    entry gone, brand text exact).
+  - In-app clock removed (#clock hidden).
+  - ★R star reminders button restored in header with panel
+    (add text+date+time, list, Done/Delete) + native alarms via
+    AndroidReminders bridge (ReminderReceiver/BootReceiver,
+    manifest permissions/receivers restored from bd96a1f).
+  - Egg moved from header to beside the Unity footer.
+  - Entry animation restored exact: chrome star spins in from
+    left, shine sweep, spins out right, 2s total (kill at 2000ms).
+  - Batches untouched (user selects himself at login).
+- Screenshot proof (headless Chromium capture of the tester UI;
+  greeting additionally DOM-verified as above):
+
+![Order 8 fix2 proof](order8fix2-proof.png)
+
+- Commits 0fbc44b + 785f081 pushed; APK rebuilt + verified
+  (5,151,764 bytes), release refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Order 8 fix executed: single column, font, greeting-only, Sir/Madam
 
 - Pulled heimdall eb96b82 (Order 8 fix from maker video proof).
