@@ -164,3 +164,8 @@ orange-red glow, star accents). Greeting colour by time: Subha
 Madhyanam warm amber, morning gold, evening orange-pink, night violet.
 Order 8 add: remove egg from header, place beside footer Unity is
 strength (strikethrough preserved). Remove in-app current-time clock.
+Order 8 FIX (user video proof): UI side-by-side duplicated columns ->
+single column. Default browser serif font -> real app font stack.
+Greeting: remove name entirely ("Subha Sayantram" only), Batch A.
+Faculty: male = Sir, female = Madam (Dr. Naik Sir, Dr. Sahithi Madam).
+Screenshot proof in LEDGER before release.
