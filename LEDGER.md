@@ -2,6 +2,23 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker "total crash / black screen": real-device cause fixed
+
+- Maker: app totally crashes, nothing, black screen. Diagnosis: the
+  reminder JS bridge called requestPermissions() from WebView's
+  JS-interface thread (not UI thread) — illegal on a real phone,
+  crashes the app at launch when saved reminders re-schedule.
+  Headless Chromium never exercised the native bridge, so it
+  passed there.
+- Fix: all bridge work (permission request, SharedPreferences
+  mirror, AlarmManager schedule/cancel) wrapped in runOnUiThread
+  + try/catch. Added a CSS failsafe so the entry splash hides
+  itself after 2.4s even if its JS never runs, plus window.onerror
+  that dismisses the splash and reveals login on any JS error.
+- Commit 1f87f74 pushed; APK rebuilt + verified, release
+  refreshed (v1.0-test --clobber), Downloads copy hash-verified
+  identical: https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+
 ## 2026-12-17 — Maker bug: first-launch black screen + login box, fixed
 
 - Maker report: on first open, tapping shows the name box and then a
