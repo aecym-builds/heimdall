@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Squircle bottom nav + smooth circular shadow indicator (proof in repo)
+
+- Updated `#bottomNav` in Ryzentronz-Tester to squircle (`border-radius:22px`,
+  `padding:6px 8px`) with a sliding circular shadow indicator
+  (`#navThumb`, `44x44px`, `border-radius:50%`, smooth `left` transition
+  `cubic-bezier(.32,.72,0,1)` between Week / Day list / Reminders).
+- Proof screenshot (`nav-squircle-proof.png`) verified `leftBefore: 69.5px`
+  → `leftAfter: 192.5px` on `Day list` tap.
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  9138fe9ab87791744dda3da828fd79ec0413d59bee19ffd965915ef62a535690`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`); release refreshed
+  (`v1.0-test --clobber`):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+
 ## 2026-12-17 — Order 15 COMPLETE executed: PNG splash icon removed, polished glass nav + star R logo (proof in repo)
 
 - Pulled heimdall `d864e70` (Order 15 COMPLETE) and Ryzentronz-Tester
