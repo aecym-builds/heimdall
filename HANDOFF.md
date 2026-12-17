@@ -201,3 +201,6 @@ App+reminder logo star R black. Theme full screen no borders.
 Screenshot proof or NO release.
 Order 12: pinch zoom OFF, normal scroll/buttons, bottom nav app feel,
 welcome tutorial setup once only. Pull latest Tester, build, release.
+Order 13: glass bottom nav Week/Day list/Star R reminders. No black-
+white PNG icon before animation; direct animation. Zoom off native
+exact lines, welcome setup once. Pull latest Tester, build, proof.
