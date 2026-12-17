@@ -2,6 +2,14 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker tweak: star button is the app logo itself (tester)
+
+- ★R text glyph in the header star (reminders) button replaced
+  with the app logo itself (chrome star R, icons/pwa-192.png),
+  clipped round in the button. Same artwork as the entry star.
+- Tester commit 6790418 pushed; APK rebuilt + verified, release
+  refreshed (v1.0-test --clobber), Downloads copy updated.
+
 ## 2026-12-17 — Order 8 fix2 executed: name in greeting, no clock, star reminders, egg footer, exact entry
 
 - Pulled heimdall c2d1ce2 (Order 8 fix2). Applied on the current
