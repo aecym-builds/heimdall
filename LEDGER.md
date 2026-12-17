@@ -2,6 +2,29 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 8 fix executed: single column, font, greeting-only, Sir/Madam
+
+- Pulled heimdall eb96b82 (Order 8 fix from maker video proof).
+  No warden code push accompanied it — implemented installer-side
+  on the reverted older UI (a895c60 base):
+  - Week grid: side-by-side duplicated columns -> single column,
+    full-width stacked day cards.
+  - Font: default serif -> Roboto/"Noto Sans"/system sans stack.
+  - Greeting: name removed entirely — header is greeting only
+    (e.g. "Subha Sayantram"); Batch tag (Batch A) still shown.
+  - Faculty labels: male teachers get "Sir", female "Madam"
+    suffix (Dr. Naik Sir, Dr. Sahithi Madam).
+- Screenshot proof (headless Chromium, tester copy pre-logged as
+  Batch A): greeting-only header, Batch A tag, single-column
+  SUN/MON full-width cards, Sir/Madam suffixes visible.
+
+![Order 8 fix proof](order8fix-proof.png)
+
+- Commit a763629 pushed; APK rebuilt + verified, release
+  refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Maker rejected Order 8 UI: tester reverted to older design
 
 - Maker verdict on Order 8 revamp: "this is shit" / "completely ui
