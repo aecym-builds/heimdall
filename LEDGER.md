@@ -2,6 +2,34 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Order 20 verified on public v2.2 (no code change needed, proof attached)
+
+- Pulled heimdall ce2493e (Order 20 complete). Main repo has no
+  Order 20 code commit (latest still 33070e2 / v2.2) — audited
+  the shipped v2.2 against every Order 20 item instead:
+  - Notifications proper: POST_NOTIFICATIONS requested on open
+    and on reminder actions (UI thread), channels for
+    Reminders + App Updates, exact alarms with inexact
+    fallback (canScheduleExactAlarms-gated, no crash).
+  - Tester button/bar gone in main: grep testerBar/testDate/
+    TESTER MODE/festPicker = 0 in built index.
+  - Welcome tutorial gone: grep tutorial/tutOk = 0.
+  - Login title exact "Welcome Ryzentronian"; anonymous ping
+    once first open (ryz_pinged); in-app update check via the
+    download symbol (newer -> banner + notification + APK link;
+    none -> "Nenu inka bunk kotaledhu").
+  - textZoom=100, overview zoom off; black background; batches
+    untouched.
+- Screenshot proof (CDP capture of the public build, logged-out
+  login over the dimmed app — download symbol visible beside
+  brainwash, greeting header, Sir/Madam labels, no tutorial):
+
+![Order 20 proof](order20-proof.png)
+
+- No new release required: v2.2 asset already matches this code
+  (sha256 b34c6af5...002c6, also in /sdcard/Download). Tester
+  remains paused per maker direction.
+
 ## 2026-12-18 — Maker direction: tester paused, main app only
 
 - Maker: "no need for tester for Now only the main app is enough".
