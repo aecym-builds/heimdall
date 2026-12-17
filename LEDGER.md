@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 12 executed: pinch zoom off, bottom nav, tutorial once-only, released
+
+- Pulled heimdall `1e293b6` (Order 12) and Ryzentronz-Tester `f2dba55`
+  ("Bottom nav, tutorial text, no zoom meta").
+- Added native WebView pinch-zoom disable in `MainActivity.java`
+  (`setSupportZoom(false)`, `setBuiltInZoomControls(false)`,
+  `setDisplayZoomControls(false)`) alongside `user-scalable=no` meta,
+  keeping normal scroll/buttons, bottom nav (`#bottomNav`), and
+  once-only welcome tutorial (`ryz_tutorial_seen`).
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  c47416d7380cd6ffe6c8aeaaf4e6caed68114e159cd6601175de5b9e6e9c53ad`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`); release
+  refreshed (`v1.0-test --clobber`):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  Public app unchanged.
+
 ## 2026-12-17 — Order 11 STRICT FINAL executed: chrome star R entry, black splash, small tester panel, borderless theme (proof in repo)
 
 - Pulled heimdall `cedd5d4` (Order 11 STRICT FINAL `72f07bc`) and
