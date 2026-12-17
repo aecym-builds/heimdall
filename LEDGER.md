@@ -2,6 +2,27 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 10 correction executed: tap-reveal stagger, no entry video
+
+- Pulled heimdall 7f7c1ff (Order 10 correction: NO entry.mp4, NO
+  video player; native star animation AS-IS; after animation,
+  tap -> elements reveal one-by-one; pull 53d80e0+ first).
+- Already compliant on entry.mp4 (removed in f5a7881; CSS star
+  spins in left/shine/spins out right, 2s). Restored the staggered
+  rise reveal gated on entry finish: elements animate in
+  one-by-one (0/.08/.16/.24/.32s) only after the splash ends or
+  is tapped through (f9f47fc). Single-column week and teacher
+  nowrap overrides re-verified present (they had been dropped by
+  later index rewrites; restored in 9262f65).
+- Screenshot proof (CDP capture, demo Batch A login):
+
+![Order 10 proof](order10-proof.png)
+
+- Rebuilt + verified (sha256 9704021b…490f0, Downloads identical);
+  release refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  Batches untouched. Public app unchanged.
+
 ## 2026-12-17 — Order 8 fix2 executed: name greeting, no clock, star reminders, egg footer, exact entry (proof in repo)
 
 - Pulled heimdall c2d1ce2 (Order 8 fix2) + tester 53d80e0
