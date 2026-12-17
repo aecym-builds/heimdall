@@ -216,3 +216,6 @@ Screenshot proof or no release. Batches untouched.
 Order 15 COMPLETE: pull latest Tester. Remove black-white PNG splash
 icon completely, direct animation. Glass UI smooth polished. Bottom
 nav star R logo, wider bar. All Order 14 rules stand. Proof or no release.
+Order 16 COMPLETE: pull latest Tester. Nav slide-to-move. Top star
+removed. Reminders tap asks POST_NOTIFICATIONS permission. All prior
+rules stand. Proof or no release.
