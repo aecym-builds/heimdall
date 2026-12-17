@@ -141,3 +141,6 @@ report in LEDGER. Public Ryzentronz unchanged.
 Order 7 update: latest Tester commit 6ee428b — pixel SPRITES per
 festival (snowflake/diya/kite/moon/flower/flame, own motion each),
 replacing generic falling squares. Pull that, build, release.
+Order 7 final: Tester 3f2ba68 festival SCENES (snow city/diyas/kites/
+mosque/holi/bathukamma/temple/peacock/flag), old fest videos+sprites
+removed. Pull, build Tester APK, release, LEDGER.
