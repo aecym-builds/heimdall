@@ -186,3 +186,8 @@ spins out right, 2s, black) as app asset, play on open then reveal.
 Native: WebView textZoom=100, no overview zoom; SCHEDULE_EXACT_ALARM
 with inexact fallback (no crash), POST_NOTIFICATIONS runtime, channel,
 setExactAndAllowWhileIdle. Logo star R black, ask user at build time.
+Order 10 FIX ALL 12 (video proof): no white splash; entry animation
+AS-IS native (star spin-in/shine/spin-out, no video player/play button);
+login persists; tester panel collapsible small; week cards no cut;
+single reveal not pieces; app logo + reminder = star R black bg;
+theme full screen no border draw. Screenshot proof before release.
