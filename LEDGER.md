@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker bug: tester festival video not playing, fixed + released
+
+- Maker report: animated festival background video does not play
+  in tester app (gradient theme worked, video static/absent).
+- Diagnosis: videos valid (h264 yuv420p, bright frames); WebView
+  gesture setting OK. Cause: play() was called synchronously
+  right after load() on source switch, which WebView/Chrome
+  aborts; no retry on canplay.
+- Fix (RyzentronzTester e8263b2): muted property set explicitly,
+  autoplay attribute added, playFest() retries play once on
+  canplay when the first attempt rejects. Rebuilt + verified,
+  release asset refreshed (v1.0-test --clobber), APK also in
+  /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Maker feedback: animated festival videos in tester (not just colors)
 
 - Maker: "not just ui color I need an animated video" + brain
