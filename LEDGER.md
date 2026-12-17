@@ -2,6 +2,16 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker direction: NO update pushes to Downloads/Releases until maker says
+
+- Maker: "don't push any new update to download next time until
+  I say". Standing rule from now on: do NOT copy new APKs to
+  /sdcard/Download and do NOT upload/release new GitHub release
+  assets unless the maker explicitly asks for that push in the
+  current request. Local builds for verification are fine;
+  publishing is gated on the maker's word. (Tester remains
+  paused; main app only.)
+
 ## 2026-12-18 — Order 20 verified on public v2.2 (no code change needed, proof attached)
 
 - Pulled heimdall ce2493e (Order 20 complete). Main repo has no
