@@ -2,6 +2,21 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker rejected Order 8 UI: tester reverted to older design
+
+- Maker verdict on Order 8 revamp: "this is shit" / "completely ui
+  older pls". Reverted tester UI to the pre-Order-8 state
+  (7c3d4c8: pixel scenes on black, login name+batch, greeting +
+  Dr. name header, brainwash top-right, egg in header, clock
+  visible, week snap-scroll) — commit a895c60. Order 8 additions
+  (reminders bridge/receivers, tutorial, HELIO, egg-to-footer,
+  clock removal, SVG entry) removed from tester build.
+- Rebuilt + verified (5,131,289 bytes, same size as the Order 7
+  final build); release asset refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+  Public app unchanged.
+
 ## 2026-12-17 — Order 8 executed: direct entry, reminders, tutorial, glass-dark revamp
 
 - Pulled heimdall cd7eb8c/60a29c4/d7b3150 (Order 8 + HELIO/greeting
