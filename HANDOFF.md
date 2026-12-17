@@ -232,3 +232,6 @@ All prior rules. Proof or no release.
 Order 19 COMPLETE: pull latest. Remove welcome tutorial completely.
 Login title exact: Welcome Ryzentronian. Anonymous ping once first
 open only. All Order 18 rules stand. Proof or no release.
+Order 20 COMPLETE: notification code proper, tester button/bar gone
+in this update, welcome tutorial gone, Welcome Ryzentronian, ping
+once, update in-app. All prior rules. Proof or no release.
