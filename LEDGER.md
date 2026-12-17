@@ -2,6 +2,29 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 16 COMPLETE executed: nav slide-to-move, top star removed, POST_NOTIFICATIONS on Reminders tap (proof in repo)
+
+- Pulled heimdall `0f44dae` (Order 16 COMPLETE) and Ryzentronz-Tester
+  `155b25f` (top star removed, greeting/name/batch sizes).
+- Added touch slide-to-move on `#bottomNav` (`touchstart`/`touchmove`/
+  `touchend` dragging `#navThumb` with `touch-action:none` and snap to
+  nearest tab).
+- Added `AndroidReminders.requestPermission()` on UI thread in
+  `MainActivity.java` and wired it to Reminders tap (`k==='rem'`),
+  requesting `POST_NOTIFICATIONS` on Android 13+ (API 33+) immediately
+  when opening Reminders.
+- All prior rules stand (chrome star R entry, no PNG splash icon,
+  native zoom OFF, collapsed tester bar, borderless theme, batches
+  untouched).
+- Screenshot proof (CDP capture, demo Batch A login):
+
+![Order 16 proof](order16-proof.png)
+
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  f57e8d7fc3921b2eb6a861c813d4863bc8f780e4c2fcf78ac0314428069dcd3d`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`), refreshed `v1.0-test`:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+
 ## 2026-12-17 — Fix bottom-nav star R visibility + hide duplicate top star (proof in repo)
 
 - Root cause: `#bottomNav button[data-nav="rem"]` contained a 2755-byte
