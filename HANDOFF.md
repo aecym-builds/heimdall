@@ -169,3 +169,9 @@ single column. Default browser serif font -> real app font stack.
 Greeting: remove name entirely ("Subha Sayantram" only), Batch A.
 Faculty: male = Sir, female = Madam (Dr. Naik Sir, Dr. Sahithi Madam).
 Screenshot proof in LEDGER before release.
+Order 8 FIX2 (user screenshot proof): entered name not showing in
+greeting -> show it. Remove in-app clock (came back). Star R reminders
+button missing -> add. Egg still in header -> move beside footer Unity
+is strength. Entry animation was changed -> restore exact: star spins
+in left, shine sweep, spins out right (2s). DO NOT touch batches;
+user selects batch himself. Screenshot proof before release.
