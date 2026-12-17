@@ -2,6 +2,39 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 8 executed: direct entry, reminders, tutorial, glass-dark revamp
+
+- Pulled heimdall cd7eb8c/60a29c4/d7b3150 (Order 8 + HELIO/greeting
+  colours + egg-footer/no-clock adds). Tester master had no
+  Order 8 code yet — implemented installer-side on top of
+  7608b67 (login/black-bg/greeting-name retained; warden's
+  entry <img> splash replaced).
+- 1) Launch: WebView bg pure black, entry is code-drawn SVG
+  star+R (no image decode), flies in on black, tap/1.65s exits.
+- 2) ★R star button (header, brainwash stays fixed top-right):
+  reminders panel — add text+date+time, list, Done/Delete.
+  Native alarm via JS bridge (AndroidReminders): AlarmManager
+  -> ReminderReceiver notification even when app closed;
+  SharedPreferences mirror + BootReceiver re-arms after reboot;
+  POST_NOTIFICATIONS requested on first schedule (API 33+).
+- 3) Tutorial on first open after login (star=reminders,
+  day=classes, egg=surprise, Got-it skip persisted);
+  long-press ★R (600ms) reopens it anytime.
+- 4) Glass Dark: black bg always (festival pixel scenes only on
+  festival days, no everyday city), small circular brainwash
+  (64px), 1-line greeting, collapsible tester panel, full-width
+  stacked cards, teacher names single-line ellipsis.
+- Adds: HELIO-style serif brand (cream, orange-red glow, ✦
+  accents) with greeting colours by time (morning gold, midday
+  amber, evening pink-orange, night violet); egg button moved
+  beside the Unity footer; in-app clock removed (hidden).
+- Commit bd96a1f pushed; APK rebuilt + apksigner verified
+  (5,135,380 bytes; login/pixFx/star/reminders/tutorial and
+  both receivers verified in the APK). Release refreshed:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+  Public Ryzentronz unchanged.
+
 ## 2026-12-17 — Order 7 add executed: entry-animation build released (login/black-bg restored)
 
 - Pulled heimdall 8c1a251 (Order 7 add: entry animation star R +
