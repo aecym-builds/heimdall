@@ -2,6 +2,14 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker direction: tester paused, main app only
+
+- Maker: "no need for tester for Now only the main app is enough".
+  Ryzentronz-Tester is paused (no further tester builds/orders
+  until maker reopens it). All work goes to the public repo
+  (aecym-builds/Ryzentronz), currently v2.2 (33070e2/techOrder19),
+  release asset hash-verified against /sdcard/Download.
+
 ## 2026-12-18 — Order 19 executed: tutorial removed, Welcome Ryzentronian title, once-only anonymous ping (proof in repo)
 
 - Pulled heimdall ea6e160 (Order 19 complete). No Order 19 code
