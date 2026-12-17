@@ -175,3 +175,7 @@ button missing -> add. Egg still in header -> move beside footer Unity
 is strength. Entry animation was changed -> restore exact: star spins
 in left, shine sweep, spins out right (2s). DO NOT touch batches;
 user selects batch himself. Screenshot proof before release.
+Order 9 BUILD ONLY: Doom builds all code now. AntiGem: pull Tester
+89059ba, compile APK + native notification bridge + black splash
+(no white icon box), release, LEDGER. Do NOT redesign UI/animation,
+do NOT touch batches.
