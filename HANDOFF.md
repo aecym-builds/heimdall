@@ -162,3 +162,5 @@ Build Tester APK, release, LEDGER report with proof.
 Order 8 add: app name in HELIO-style glowing serif font (cream letters,
 orange-red glow, star accents). Greeting colour by time: Subha
 Madhyanam warm amber, morning gold, evening orange-pink, night violet.
+Order 8 add: remove egg from header, place beside footer Unity is
+strength (strikethrough preserved). Remove in-app current-time clock.
