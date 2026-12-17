@@ -2,6 +2,18 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker direction: black background, festival effects only (tester)
+
+- Maker: no colour washes — keep the background black, add the
+  effects only. Applied in tester (ae5bd64): body background no
+  longer takes the festival gradient; banner is a plain dark card;
+  selected pill/toggle no longer take festival gradients; status
+  card keeps only the leisure gradient (festival override removed).
+  Effects remain: warden pixel canvas particles + festival
+  background video, brainwash fixed top-right.
+- Rebuilt + verified; release refreshed (v1.0-test --clobber),
+  APK in /sdcard/Download/RyzentronzTester.apk. Public unchanged.
+
 ## 2026-12-17 — Order 7 executed: pixel festivals build released (login restored)
 
 - Pulled heimdall 1f5cd90 (Order 7: pull 142ddba pixel particles +
