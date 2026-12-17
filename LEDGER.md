@@ -2,6 +2,15 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker tweak: greeting + Dr. name header (tester)
+
+- Header when logged in now reads "<greeting>, Dr. <name>"
+  (Subodayam / Subha Madhyanam / Subha Sayantram / Subha Rathri
+  by time of day) — the word Ryzentronz is replaced by the user
+  name. Logged-out header unchanged (greeting + Ryzentronz).
+- Tester commit 7c3d4c8 pushed; APK rebuilt + verified, release
+  refreshed (v1.0-test --clobber), Downloads copy updated.
+
 ## 2026-12-17 — Order 7 final executed: festival scenes build released
 
 - Pulled heimdall 5454dcf (Order 7 final) and tester master
