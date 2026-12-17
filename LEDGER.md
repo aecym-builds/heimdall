@@ -2,6 +2,34 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 11 STRICT FINAL executed: chrome star R entry, black splash, small tester panel, borderless theme (proof in repo)
+
+- Pulled heimdall `cedd5d4` (Order 11 STRICT FINAL `72f07bc`) and
+  Ryzentronz-Tester `dbcc08d`.
+- Applied Order 11 fixes in Ryzentronz-Tester:
+  - Entry animation restored to chrome star R `<img>` (`0fbc44b`
+    spin-in/shine/spin-out, 2s) — removed flat unicode `★` `.starR`,
+    no video player, fixed missing closing `</div>` on `#entry`.
+  - Pure black Activity window (`ColorDrawable(0xFF000000)` in
+    `MainActivity.java`) so no white/gray splash occurs.
+  - Tester panel starts collapsed (`class="collapsed"`, `▸` toggle,
+    `display:none!important` on children, compact 33px bar).
+  - Festival theme (`body.fest`) full-screen with `padding:0` and
+    `max-width:100%` — zero outer border.
+  - Verified tutorial once-only (`ryz_tutorial_seen`), persistent login
+    (`ryz_tester_user`), and star R black logos (`app_icon.png`,
+    `ReminderReceiver`, `#starBtn`).
+- Screenshot proof (CDP capture, demo Batch A login):
+
+![Order 11 proof](order11-proof.png)
+
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  4149f5006245ad5abdc960d7451ac1e2dd800048488081fbb67d881b474ce6a3`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`); release
+  refreshed (`v1.0-test --clobber`):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  Public app unchanged.
+
 ## 2026-12-17 — Credit handoff set up for Antigravity (tester repo)
 
 - Skill `credit-handoff` applied to Ryzentronz-Tester: repo-root
