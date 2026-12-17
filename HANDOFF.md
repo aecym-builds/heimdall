@@ -191,3 +191,6 @@ AS-IS native (star spin-in/shine/spin-out, no video player/play button);
 login persists; tester panel collapsible small; week cards no cut;
 single reveal not pieces; app logo + reminder = star R black bg;
 theme full screen no border draw. Screenshot proof before release.
+Order 10 CORRECTION (overrides Order 9): NO entry.mp4, NO video player.
+Native star animation AS-IS. After animation, tap -> elements reveal
+one-by-one. Pull latest Tester master first (53d80e0+).
