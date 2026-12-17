@@ -194,3 +194,8 @@ theme full screen no border draw. Screenshot proof before release.
 Order 10 CORRECTION (overrides Order 9): NO entry.mp4, NO video player.
 Native star animation AS-IS. After animation, tap -> elements reveal
 one-by-one. Pull latest Tester master first (53d80e0+).
+Order 11 STRICT FINAL: animation AS-IS chrome star R spin-in/shine/
+spin-out, DO NOT redesign, no flat star, no video player. No white
+splash. Tutorial once only. Login persists. Tester panel small.
+App+reminder logo star R black. Theme full screen no borders.
+Screenshot proof or NO release.
