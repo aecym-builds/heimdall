@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Fix bottom-nav star R visibility + hide duplicate top star (proof in repo)
+
+- Root cause: `#bottomNav button[data-nav="rem"]` contained a 2755-byte
+  all-black JPEG (`maxRgb: 0`), while `#starBtn` in the header held the
+  real 2847-byte chrome star R JPEG.
+- Replaced bottom-nav star `<img>` with the real chrome star R JPEG
+  (`maxRgb: 249`), hid `#starBtn` in `.head-right` (`display:none`), and
+  bound tutorial long-press to the bottom-nav star button.
+- Updated proof screenshot `nav-squircle-proof.png`, rebuilt + verified
+  `RyzentronzTester.apk` (`sha256:
+  c6b5a63eedee10a15584edd18131dbcd4b77e31799eca54f122fed2ab7ceb824`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`), refreshed `v1.0-test`:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+
 ## 2026-12-17 — Squircle bottom nav + smooth circular shadow indicator (proof in repo)
 
 - Updated `#bottomNav` in Ryzentronz-Tester to squircle (`border-radius:22px`,
