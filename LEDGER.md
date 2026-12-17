@@ -2,6 +2,32 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 15 COMPLETE executed: PNG splash icon removed, polished glass nav + star R logo (proof in repo)
+
+- Pulled heimdall `d864e70` (Order 15 COMPLETE) and Ryzentronz-Tester
+  `f28ec4a` + `d12ce2d` (wider polished glass bottom nav with star R
+  logo, top toggle removed, larger faculty text).
+- Removed Android 12+ PNG splash icon completely via
+  `res/values/styles.xml` and `res/values-v31/styles.xml`
+  (`windowSplashScreenBackground=@android:color/black`,
+  `windowSplashScreenAnimatedIcon=@android:color/transparent`,
+  `android:theme="@style/AppTheme"` in `AndroidManifest.xml`), so launch
+  goes straight into the chrome star R entry animation.
+- All Order 14 rules remain verified (no video player, no flat star,
+  tap-reveal, native zoom OFF, welcome once-only, login persists,
+  collapsed tester bar, borderless full-screen theme, circular
+  brainwash, egg beside Unity, alarms/notifications, batches untouched).
+- Screenshot proof (CDP capture, demo Batch A login):
+
+![Order 15 proof](order15-proof.png)
+
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  9b9309d458cef92d2e79879a67cd5371692a37aa307a67d2aa49894a89386d40`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`); release
+  refreshed (`v1.0-test --clobber`):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  Public app unchanged.
+
 ## 2026-12-17 — Order 14 COMPLETE FINAL executed: glass bottom nav, greeting+name, all items verified (proof in repo)
 
 - Pulled heimdall `a1bdde1` (Order 14 COMPLETE FINAL) and
