@@ -2,6 +2,29 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 17 COMPLETE executed: POST_NOTIFICATIONS on open+reminder, update check prompt+notification, no tap rectangles (proof in repo)
+
+- Pulled heimdall `5a60e5d` (Order 17 COMPLETE) and Ryzentronz-Tester
+  `d69576c` (no tap highlight rectangles).
+- Added `POST_NOTIFICATIONS` request on app open (`requestNotificationPermission()`
+  in `MainActivity.onCreate()`) in addition to reminder tap/schedule.
+- Added `INTERNET` permission in `AndroidManifest.xml` and `checkForUpdate()`
+  in `MainActivity.java`: checks `v1.0-test` release asset `updated_at`
+  against `PackageInfo.lastUpdateTime`; if newer, shows `AlertDialog`
+  prompt + `updates` notification (`R.drawable.app_icon`), tap opens
+  APK download URL (`ACTION_VIEW`, never silent).
+- All prior rules stand (smooth squircle nav + slide-to-move, chrome
+  star R entry, no PNG splash icon, native zoom OFF, collapsed tester
+  bar, borderless theme, batches untouched).
+- Screenshot proof (CDP capture, demo Batch A login):
+
+![Order 17 proof](order17-proof.png)
+
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  2c509f5df4ff2fc7fe7905b93d55e350b7b34e04925b928ae2d45da4ca082367`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`), refreshed `v1.0-test`:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+
 ## 2026-12-17 — Order 16 COMPLETE executed: nav slide-to-move, top star removed, POST_NOTIFICATIONS on Reminders tap (proof in repo)
 
 - Pulled heimdall `0f44dae` (Order 16 COMPLETE) and Ryzentronz-Tester
