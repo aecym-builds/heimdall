@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 7 update executed: pixel sprites built, black bg + login restored
+
+- Pulled heimdall 0734208 (pixel sprites per festival) and tester
+  master 6ee428b (snowflake/diya/kite/moon/flower sprites).
+- That commit's index was based on a pre-login, pre-black-bg file:
+  it dropped the first-run login and restored festival gradient
+  washes. Re-applied both maker directions on top (4358a49):
+  black background always (effects only) + login (name from
+  92-name roster + batch A-D, Dr. header).
+- Rebuilt: RyzentronzTester.apk verified; pixFx + login verified
+  inside assets/index.html. Release refreshed (v1.0-test
+  --clobber): https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Maker direction: black background, festival effects only (tester)
 
 - Maker: no colour washes — keep the background black, add the
