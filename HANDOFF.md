@@ -181,3 +181,8 @@ Order 9 BUILD ONLY: Doom builds all code now. AntiGem: pull Tester
 do NOT touch batches.
 Order 9 add: Tester 30380b9 CSS star entry. App logo = same star R,
 black bg, no white box. At build time, ask user before finalising logo.
+Order 9 final: add entry.mp4 (Doom star video: spins in left, shine,
+spins out right, 2s, black) as app asset, play on open then reveal.
+Native: WebView textZoom=100, no overview zoom; SCHEDULE_EXACT_ALARM
+with inexact fallback (no crash), POST_NOTIFICATIONS runtime, channel,
+setExactAndAllowWhileIdle. Logo star R black, ask user at build time.
