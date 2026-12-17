@@ -2,6 +2,21 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 9 add executed: CSS star entry build, logo confirmed by maker
+
+- Pulled heimdall d36613f (Order 9 add: Tester 30380b9 CSS star
+  entry; app logo = same star R, black bg, no white box; ask user
+  before finalising logo) and tester master through 30380b9
+  (incl. fd8e3cf week-grid giant-stripe fix).
+- Logo asked at build time per order: maker confirmed keep the
+  current chrome star R (app icon + entry star + star button).
+- Build only, no UI/animation/batch changes: bash build.sh,
+  apksigner verify OK, 5,139,476 bytes; login/pixFx/entry markers
+  verified in APK. Release refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk
+  (sha256 4856f139…239db).
+
 ## 2026-12-17 — Order 9 executed: BUILD ONLY (no UI/animation/batch changes)
 
 - Pulled heimdall 5c665f8 (Order 9: build only — Doom builds all code;
