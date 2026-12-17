@@ -2,6 +2,32 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Order 19 executed: tutorial removed, Welcome Ryzentronian title, once-only anonymous ping (proof in repo)
+
+- Pulled heimdall ea6e160 (Order 19 complete). No Order 19 code
+  existed in Tester or Main yet — implemented installer-side in
+  both apps.
+- Welcome tutorial removed completely (overlay div, CSS, JS incl.
+  long-press reopen) in Ryzentronz-Tester and Ryzentronz.
+- Login title is now exactly "Welcome Ryzentronian" in both apps
+  (name input + batch A-D below, unchanged rules).
+- Anonymous ping once on first open only: fire-and-forget counter
+  image to hits.seeyoufarm.com keyed by each repo URL, gated by
+  localStorage ryz_pinged (set before the request; no personal
+  data; silent on failure). GitHub release download counts remain
+  the cumulative download truth.
+- All Order 18 rules stand (download-symbol update check on main,
+  exact no-update line, native notifyUpdate bridge).
+- Screenshot proof (CDP capture, logged-out login screen;
+  DOM-verified brand + tutorialEl=false in harness):
+
+![Order 19 proof](order19-proof.png)
+
+- Tester commit pushed, v1.0-test asset refreshed; Main bumped
+  to v2.2 (versionCode 6) with a new GitHub release:
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.2
+  Both APKs verified + hash-identical in /sdcard/Download.
+
 ## 2026-12-17 — Order 18 executed: permission 1st open, welcome once, main tester-strip + download-symbol update check
 
 - Pulled heimdall 87a6779 (Order 18 COMPLETE). Tester latest
