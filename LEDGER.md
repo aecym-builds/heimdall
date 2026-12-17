@@ -2,6 +2,31 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 18 executed: permission 1st open, welcome once, main tester-strip + download-symbol update check
+
+- Pulled heimdall 87a6779 (Order 18 COMPLETE). Tester latest
+  61d7305 already carries Orders 16/17 (permission on open +
+  reminder tap, update-check prompt + notification, welcome/
+  tutorial once, slide nav); rebuilt as-is, verified markers,
+  refreshed v1.0-test release
+  (https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test),
+  APK in /sdcard/Download/RyzentronzTester.apk.
+- Main (public) Order 18 work implemented installer-side on
+  v2.0 (dca397e): removed all tester code/text from the public
+  index (testerBar div/CSS, date-time override wiring incl.
+  nowInfo testDate/testMin, dead tester nav handler; grep = 0
+  tester leaks in built APK). Added ⬇ download symbol beside
+  brainwash: tap runs the update check — newer release shows
+  version banner + native notification (notifyUpdate bridge),
+  tap Download opens the APK URL; no update shows the exact
+  line "Nenu inka bunk kotaledhu".
+- Version bumped to 2.1 (versionCode 5). Committed c555fa3,
+  pushed; new GitHub release v2.1 with verified APK
+  (sha256 11ee64d5...22f, identical in /sdcard/Download):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.1
+- Prior rules kept (login persists, batches untouched, black
+  bg, star-R logo, exact-alarm fallback, entry shield).
+
 ## 2026-12-17 — Order 17 COMPLETE executed: POST_NOTIFICATIONS on open+reminder, update check prompt+notification, no tap rectangles (proof in repo)
 
 - Pulled heimdall `5a60e5d` (Order 17 COMPLETE) and Ryzentronz-Tester
