@@ -235,3 +235,5 @@ open only. All Order 18 rules stand. Proof or no release.
 Order 20 COMPLETE: notification code proper, tester button/bar gone
 in this update, welcome tutorial gone, Welcome Ryzentronian, ping
 once, update in-app. All prior rules. Proof or no release.
+Order 21: download symbol tap must respond: update check, banner or
+exact no-update text. Notification tap works, keep. All prior rules.
