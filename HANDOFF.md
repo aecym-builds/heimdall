@@ -131,3 +131,10 @@ WebView locked to assets), 288232c0/2304e4d0 brainwash fill/square,
 d3f43b57 footer "<s>Unity</s> is strength". New square muted
 brainwash.mp4 (480x480, 551 KB, brain full in frame) with maker;
 replace repo file with it. Pull latest, build, APK to Releases.
+
+Order 7 (2026-12-17): Ryzentronz-Tester — pull latest master
+(142ddba pixel festival particles + 6bf671c festival contrast:
+dark glass panel, opposite text). Build RyzentronzTester.apk with
+build.sh, verify festival jump picker (Christmas pixel snow,
+Diwali bursts), upload APK to Ryzentronz-Tester Releases,
+report in LEDGER. Public Ryzentronz unchanged.
