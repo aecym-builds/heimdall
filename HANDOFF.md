@@ -144,3 +144,5 @@ replacing generic falling squares. Pull that, build, release.
 Order 7 final: Tester 3f2ba68 festival SCENES (snow city/diyas/kites/
 mosque/holi/bathukamma/temple/peacock/flag), old fest videos+sprites
 removed. Pull, build Tester APK, release, LEDGER.
+Order 7 add: Tester c49c04e entry animation star R + footer fix.
+Rebuild APK, release, LEDGER.
