@@ -2,6 +2,25 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Maker request: Ryzentronz Tester app built + released
+
+- New separate tester app (maker-approved plan): package
+  com.example.classtimetable.tester, label "Ryzentronz Tester",
+  installs alongside the public app. App-only (widget receiver
+  removed in tester build), same offline WebView pipeline.
+- Tester controls: calendar date picker (2026-12-17..2027-12-31)
+  + time slider override feeding greeting/leisure/festival logic,
+  Today reset, and a festival jump picker (24 entries: Christmas
+  2026 + 2027 national/Telugu set incl. Bhogi, Kanuma, Good
+  Friday, Bakrid; excl. Gandhi Jayanti + Karthika Deepam per maker).
+- Whole-app festival theme on match: page background, banner,
+  status card, selected day pill and toggle take the festival
+  gradient; brainwash video stays fixed top-right in all themes.
+- Repo: https://github.com/aecym-builds/Ryzentronz-Tester
+  Release: https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK 4.9 MB, apksigner verified, also in /sdcard/Download/
+  RyzentronzTester.apk. Public Ryzentronz unchanged.
+
 ## 2026-12-16 — Maker request: PWA route for iPhone, hosted on GitHub Pages
 
 - Added PWA support to Ryzentronz (ff139d8): manifest.webmanifest,
