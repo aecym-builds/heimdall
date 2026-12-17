@@ -146,3 +146,16 @@ mosque/holi/bathukamma/temple/peacock/flag), old fest videos+sprites
 removed. Pull, build Tester APK, release, LEDGER.
 Order 7 add: Tester c49c04e entry animation star R + footer fix.
 Rebuild APK, release, LEDGER.
+
+## Order 8: Tester direct entry + reminders + tutorial + UI revamp
+1. Launch: pure black splash, NO white icon box. Entry star animation
+   starts first frame, code-drawn (SVG/CSS), no image decode lag.
+2. Star R button in header: reminders panel (add text+date+time, list,
+   done/delete). Native Android alarm -> notification at set time even
+   when app closed. JS bridge from WebView.
+3. Tutorial on first open: star=reminders, day=classes, egg=surprise,
+   skip; long-press star reopens.
+4. UI revamp Glass Dark, NO pixel city everyday bg (black; festival
+   scenes only on festival days): small circle head, 1-line greeting,
+   tester panel collapsible, full-width cards, teacher names no wrap.
+Build Tester APK, release, LEDGER report with proof.
