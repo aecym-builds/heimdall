@@ -2,6 +2,17 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Credit handoff set up for Antigravity (tester repo)
+
+- Skill `credit-handoff` applied to Ryzentronz-Tester: repo-root
+  `HANDOFF.md` (done/next/build/test/blockers/decisions, incl.
+  the warden-index-drops-patches trap and the JS-bridge UI-thread
+  crash lesson) + `LEDGER.md` (milestone row, tokens unknown).
+- Committed + pushed (315d68d). Next agent: pull, read both
+  files, continue from HANDOFF "Next" (maker on-device test →
+  approved port to public; pending: remote timetable JSON,
+  open-counter analytics, native iOS).
+
 ## 2026-12-17 — Order 10 correction executed: tap-reveal stagger, no entry video
 
 - Pulled heimdall 7f7c1ff (Order 10 correction: NO entry.mp4, NO
