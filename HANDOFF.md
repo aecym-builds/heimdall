@@ -179,3 +179,5 @@ Order 9 BUILD ONLY: Doom builds all code now. AntiGem: pull Tester
 89059ba, compile APK + native notification bridge + black splash
 (no white icon box), release, LEDGER. Do NOT redesign UI/animation,
 do NOT touch batches.
+Order 9 add: Tester 30380b9 CSS star entry. App logo = same star R,
+black bg, no white box. At build time, ask user before finalising logo.
