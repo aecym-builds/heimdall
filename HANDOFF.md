@@ -204,3 +204,12 @@ welcome tutorial setup once only. Pull latest Tester, build, release.
 Order 13: glass bottom nav Week/Day list/Star R reminders. No black-
 white PNG icon before animation; direct animation. Zoom off native
 exact lines, welcome setup once. Pull latest Tester, build, proof.
+Order 14 COMPLETE FINAL (all, no corrections after): pull latest
+Tester master. Entry chrome star R animation AS-IS native, no video
+player, no white/black PNG icon before, direct animation, tap reveal
+one-by-one. Glass bottom nav Week/Day list/Star R reminders. Greeting
+top, name below, batch small (user selected). Zoom OFF native, normal
+scroll/buttons, app not webpage. Welcome setup once. Login persists.
+Tester panel small. Theme full screen no borders. Brainwash small
+circle, egg beside Unity. Alarm+notification logic. Logo star R black.
+Screenshot proof or no release. Batches untouched.
