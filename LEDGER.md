@@ -2,6 +2,28 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 9 final executed: entry video + native fixes, released
+
+- Pulled heimdall cef20e9 (Order 9 final) and tester ca48a20
+  (entry video element; widget notice/name/date removed by
+  warden — login/greeting-name verified still present).
+- Maker-supplied star entry video used as assets/entry.mp4:
+  prepared muted + compressed (1080x1920, 2.0s, 163,989 bytes;
+  original upload untouched), plays on open (autoplay muted in
+  #entry, object-fit cover on black), splash hides at 2s then
+  reveals login pending flow. Logo asked/confirmed earlier:
+  current star R kept (maker re-confirmed by sending the star
+  video itself this round).
+- Native fixes: WebView textZoom=100 + loadWithOverviewMode
+  false; reminders use setExactAndAllowWhileIdle when
+  canScheduleExactAlarms() (API 31+) with inexact fallback on
+  SecurityException (no crash); POST_NOTIFICATIONS runtime +
+  channel already in place from crash fix.
+- Commit 23bb402 pushed; APK rebuilt + verified (5,303,383
+  bytes; entry.mp4 in assets), release refreshed:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Order 9 add executed: CSS star entry build, logo confirmed by maker
 
 - Pulled heimdall d36613f (Order 9 add: Tester 30380b9 CSS star
