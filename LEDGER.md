@@ -2,6 +2,28 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 8 fix2 executed: name greeting, no clock, star reminders, egg footer, exact entry (proof in repo)
+
+- Pulled heimdall c2d1ce2 (Order 8 fix2) + tester 53d80e0
+  (star logo button, brainwash circle, tutorial-after-login,
+  theme border). Applied the remaining fix2 items installer-side:
+  greeting shows entered name again ("Subha Rathri, Dr. Aseem
+  Ahmad" — DOM-verified via CDP), in-app clock removed, egg moved
+  beside Unity footer, entry restored to the exact native CSS
+  star animation (spin-in left, shine, spin-out right, 2s — no
+  video player/play button; entry.mp4 removed from build/repo),
+  black background retained, batches untouched.
+- Caught on proof screenshot: warden index rewrites had dropped
+  the single-column week + teacher-nowrap overrides (cards were
+  cutting). Restored them (9262f65) and re-verified by screenshot:
+  single-column full-width cards, teacher names on one line
+  (Dr. Thiyaga Priya Madam), greeting-only-plus-name header,
+  Batch A tag, star-logo button, circular brainwash fixed
+  top-right, no big clock. Proof: order8fix2-proof.png.
+- Commits 9262f65 + f5a7881 pushed; APK rebuilt + verified
+  (sha256 50b3185b…069d8, identical Downloads/release), release
+  refreshed: https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+
 ## 2026-12-17 — Order 9 final executed: entry video + native fixes, released
 
 - Pulled heimdall cef20e9 (Order 9 final) and tester ca48a20
