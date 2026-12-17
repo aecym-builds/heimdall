@@ -199,3 +199,5 @@ spin-out, DO NOT redesign, no flat star, no video player. No white
 splash. Tutorial once only. Login persists. Tester panel small.
 App+reminder logo star R black. Theme full screen no borders.
 Screenshot proof or NO release.
+Order 12: pinch zoom OFF, normal scroll/buttons, bottom nav app feel,
+welcome tutorial setup once only. Pull latest Tester, build, release.
