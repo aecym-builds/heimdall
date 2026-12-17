@@ -229,3 +229,6 @@ Main: remove tester code/text, download symbol beside brainwash,
 tap=update check; update=new version show + notification, tap
 downloads APK install prompt; no update exact: Nenu inka bunk kotaledhu
 All prior rules. Proof or no release.
+Order 19 COMPLETE: pull latest. Remove welcome tutorial completely.
+Login title exact: Welcome Ryzentronian. Anonymous ping once first
+open only. All Order 18 rules stand. Proof or no release.
