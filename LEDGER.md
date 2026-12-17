@@ -2,6 +2,19 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 7 add executed: entry-animation build released (login/black-bg restored)
+
+- Pulled heimdall 8c1a251 (Order 7 add: entry animation star R +
+  footer fix, Tester c49c04e) and tester master c49c04e.
+- That commit again dropped maker directions (login, black
+  background, greeting+Dr. name). Restored all three on top
+  (7608b67): black bg always, first-run login name+batch,
+  header "<greeting>, Dr. <name>".
+- Rebuilt + verified (pixFx/entry/login present in APK);
+  release refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Maker tweak: greeting + Dr. name header (tester)
 
 - Header when logged in now reads "<greeting>, Dr. <name>"
