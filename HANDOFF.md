@@ -219,3 +219,7 @@ nav star R logo, wider bar. All Order 14 rules stand. Proof or no release.
 Order 16 COMPLETE: pull latest Tester. Nav slide-to-move. Top star
 removed. Reminders tap asks POST_NOTIFICATIONS permission. All prior
 rules stand. Proof or no release.
+Order 17 COMPLETE: pull latest Tester. POST_NOTIFICATIONS request on
+install AND reminder set. Update check on app open: new version prompt
++ notification, tap downloads APK (not silent). Smooth nav, no tap
+rectangles. All prior rules. Proof or no release.
