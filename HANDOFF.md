@@ -138,3 +138,6 @@ dark glass panel, opposite text). Build RyzentronzTester.apk with
 build.sh, verify festival jump picker (Christmas pixel snow,
 Diwali bursts), upload APK to Ryzentronz-Tester Releases,
 report in LEDGER. Public Ryzentronz unchanged.
+Order 7 update: latest Tester commit 6ee428b — pixel SPRITES per
+festival (snowflake/diya/kite/moon/flower/flame, own motion each),
+replacing generic falling squares. Pull that, build, release.
