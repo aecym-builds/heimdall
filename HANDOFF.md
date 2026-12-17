@@ -237,3 +237,5 @@ in this update, welcome tutorial gone, Welcome Ryzentronian, ping
 once, update in-app. All prior rules. Proof or no release.
 Order 21: download symbol tap must respond: update check, banner or
 exact no-update text. Notification tap works, keep. All prior rules.
+Order 22 COMPLETE: main tester option complete remove, download
+symbol shifted to that place, tap works update check. All prior rules.
