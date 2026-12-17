@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 9 executed: BUILD ONLY (no UI/animation/batch changes)
+
+- Pulled heimdall 5c665f8 (Order 9: build only — Doom builds all code;
+  AntiGem pulls Tester 89059ba, compiles APK + native notification
+  bridge + black splash, releases, logs LEDGER; do NOT redesign
+  UI/animation, do NOT touch batches).
+- Pulled Tester master 89059ba (Doom build: HELIO name, greeting
+  colours, star reminders, tutorial, clock removed) on top of the
+  real-device crash fix (1f87f74, JS bridge on UI thread + splash
+  failsafe). Verified all markers remain in the built page
+  (login, reminders, star, entry, brand-with-name) and the native
+  bridge/receivers + build script are intact.
+- Built with build.sh, apksigner verify OK, 5,151,764 bytes;
+  no source edits this round. Release asset refreshed:
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk
+  (sha256 9448c165…32e1, identical to release).
+
 ## 2026-12-17 — Maker "total crash / black screen": real-device cause fixed
 
 - Maker: app totally crashes, nothing, black screen. Diagnosis: the
