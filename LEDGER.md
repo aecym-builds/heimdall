@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 7 final executed: festival scenes build released
+
+- Pulled heimdall 5454dcf (Order 7 final) and tester master
+  through 3f2ba68 (festival SCENES replace videos/sprites:
+  snow city/diyas/kites/mosque/holi/bathukamma).
+- That index again dropped maker directions (black background,
+  first-run login). Restored both on top (a80dba2): black bg
+  always with scene effects only, login name+batch with Dr.
+  header. Removed orphaned fest/ videos + festBg remnants and
+  the build copy line (scenes are canvas-drawn, no assets).
+- Rebuilt: RyzentronzTester.apk 5,131,289 bytes, apksigner
+  verify OK; no assets/fest/ in APK, pixFx + login verified.
+  Release refreshed (v1.0-test --clobber):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  APK also in /sdcard/Download/RyzentronzTester.apk.
+
 ## 2026-12-17 — Order 7 update executed: pixel sprites built, black bg + login restored
 
 - Pulled heimdall 0734208 (pixel sprites per festival) and tester
