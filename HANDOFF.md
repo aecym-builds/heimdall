@@ -213,3 +213,6 @@ scroll/buttons, app not webpage. Welcome setup once. Login persists.
 Tester panel small. Theme full screen no borders. Brainwash small
 circle, egg beside Unity. Alarm+notification logic. Logo star R black.
 Screenshot proof or no release. Batches untouched.
+Order 15 COMPLETE: pull latest Tester. Remove black-white PNG splash
+icon completely, direct animation. Glass UI smooth polished. Bottom
+nav star R logo, wider bar. All Order 14 rules stand. Proof or no release.
