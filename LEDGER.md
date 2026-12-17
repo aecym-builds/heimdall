@@ -2,6 +2,30 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-17 — Order 14 COMPLETE FINAL executed: glass bottom nav, greeting+name, all items verified (proof in repo)
+
+- Pulled heimdall `a1bdde1` (Order 14 COMPLETE FINAL) and
+  Ryzentronz-Tester `97b8843` (glass bottom nav `Week`/`Day list`/`★`,
+  greeting top + name below, small batch tag).
+- Verified all Order 14 items: chrome star R entry `<img>` AS-IS (no
+  video player, no flat star), pure black window splash, tap-reveal
+  stagger, native WebView zoom OFF (`setSupportZoom(false)` +
+  `setBuiltInZoomControls(false)` + `setDisplayZoomControls(false)`),
+  once-only welcome tutorial, persistent login, collapsed compact
+  tester panel, borderless full-screen festival theme, circular
+  brainwash, egg beside Unity, alarm+notification bridge, star R black
+  logos, batches untouched.
+- Screenshot proof (CDP capture, demo Batch A login):
+
+![Order 14 proof](order14-proof.png)
+
+- Rebuilt + verified `RyzentronzTester.apk` (`sha256:
+  45e665cc06276b1f339f308ecd36e39ab4a86e524176133227a0f6f02b4f9c9f`,
+  copied to `/sdcard/Download/RyzentronzTester.apk`); release
+  refreshed (`v1.0-test --clobber`):
+  https://github.com/aecym-builds/Ryzentronz-Tester/releases/tag/v1.0-test
+  Public app unchanged.
+
 ## 2026-12-17 — Order 12 executed: pinch zoom off, bottom nav, tutorial once-only, released
 
 - Pulled heimdall `1e293b6` (Order 12) and Ryzentronz-Tester `f2dba55`
