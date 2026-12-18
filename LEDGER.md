@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker bug: in-app update tap downloads nothing, fixed in source (held from Downloads/release)
+
+- Maker: tapping download does not download inside the app.
+  Diagnosis: banner link went through bridge downloadUpdate(),
+  which swallowed every DownloadManager failure silently (catch
+  ignored, void return) — JS assumed handled and preventDefaulted,
+  so any native failure = tap silently did nothing. Also note:
+  on the latest version the tap correctly shows the exact
+  no-update line instead (by design).
+- Fix (Ryzentronz c3ccee8): downloadUpdate returns boolean:
+  enqueues via DownloadManager (success -> "Downloading update…"
+  toast, completion notification), caller waits briefly for the
+  result; banner JS only preventDefaults when the bridge reports
+  success, otherwise falls back to the plain link (browser
+  download via VIEW intent path). Source pushed only — per maker
+  standing rule, NOT copied to /sdcard/Download and no new
+  release until maker says push.
+
 ## 2026-12-18 — Maker: fixed APK pushed to Downloads + GitHub release v2.3 (aligned)
 
 - Maker noted Downloads had the fix but GitHub release did not.
