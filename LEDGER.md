@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: bottom nav restyled to reference (style only) — held from Downloads/release
+
+- Maker supplied a WhatsApp-style bottom-nav reference: "same
+  style remember only style not the exact words". Applied to the
+  main app bottom nav (Ryzentronz b6de561): floating black pill
+  bar, icon-over-label items (calendar/list/star-logo), selected
+  item in a raised black circle overlapping the bar. Our own
+  labels/actions unchanged (Week / Day list / Reminders).
+- Screenshot proof (CDP capture, seeded Batch A login; Week
+  selected in raised circle, download symbol beside brainwash):
+
+![Order 21 nav proof](order21nav-proof.png)
+
+- Source pushed only. Per standing maker rule NOT copied to
+  /sdcard/Download and no new release until maker says push.
+
 ## 2026-12-18 — Maker: reminder notifications still not firing → alarm-clock fix, v2.6 pushed (maker word)
 
 - Maker reported reminders still not notifying after the tone
