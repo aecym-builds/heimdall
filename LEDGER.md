@@ -2,6 +2,17 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker word "release": v3.1 published on GitHub (Downloads held)
+
+- Created GitHub release v3.1 with the verified local build
+  (versionCode 14, sha256 e7a0b518...0209a, asset digest matches):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v3.1
+- Contents: version-aware update check that cancels stale update
+  notifications when up to date, on top of v3.0 (batch roster,
+  egg night window, remote timetable).
+- Per maker standing rule, /sdcard/Download/Ryzentronz.apk NOT
+  updated (still v3.0, 11ffee3b...) until maker says downloads.
+
 ## 2026-12-18 — Maker: stale update notification must clear itself after updating (fixed in source, held)
 
 - Maker: app still shows an old "version available" prompt after
