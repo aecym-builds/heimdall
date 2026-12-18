@@ -2,6 +2,31 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker word: implement all pending, push app in GitHub → v3.0 released (Downloads held)
+
+- Batch clinical roster (Dec 2026, maker screenshot): date->
+  batch->teacher/CAMP table for Dec 18/21/22/28/29/31 applied in
+  app timeline/week/status (batch from login) and in the widget
+  (batch mirrored to native prefs at login; Camp 9:30-12:45,
+  Clinicals 9:30-11:30). Verified in browser: Batch C on
+  Fri Dec 18 shows Clinicals - Rahena Mam. Bundled defaults in
+  both layers; 2027 roster can ship via timetable updates.
+- Easter egg time window: new maker video prepared muted/
+  compressed (easter_night.mp4, original untouched) plays
+  22:30-03:00; previous easter.mp4 plays 03:01-22:29.
+- Remote timetable: timetable.json (versioned, effectiveFrom)
+  hosted on GitHub Pages; app fetches on open (saves locally,
+  newer version wins, bundled fallback offline), widget fetches
+  on update/refresh and caches. Monthly edits = push JSON only.
+- Bumped to versionCode 13 / 3.0 (CUR_VER synced). Committed
+  861c23f, pushed; GitHub release v3.0 created (asset sha256
+  11ffee3b...a2f7):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v3.0
+- Per maker standing rule: NOT copied to /sdcard/Download and
+  no pointer-graph changes await his push word. (Downloads
+  currently has no Ryzentronz.apk — maker-applied install
+  cleanup on his side.)
+
 ## 2026-12-18 — Maker word "release over git": v2.9 published (Downloads held)
 
 - Bumped main to versionCode 12 / 2.9 (CUR_VER synced), rebuilt +
