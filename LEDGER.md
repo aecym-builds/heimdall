@@ -2,6 +2,42 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker-reported bugs diagnosed + fixed in main (built locally, NOT pushed to Downloads/release)
+
+- Maker: tester (switch) button still in normal app; notification
+  permission only on download tap, shall come during installation;
+  ping check needed to know install count; update tap downloads
+  nothing. Diagnosed first, then fixed (maker: "don't directly go
+  for building first know wheres the wrong part" — diagnosis
+  reported before this build):
+  1. Switch button = leftover ## testers login UI in public header.
+     Removed button + handler + render visibility line (login
+     itself persists). Verified 0 switchBtn hits in built index.
+  2. Permission: onCreate request fires behind the entry splash /
+     can be dropped pre-resume; Android cannot ask at install time
+     (API33+ runtime by design). Moved to onResume, once-only via
+     app_prefs perm_asked flag — first launch after install,
+     visible.
+  3. Ping: hits.seeyoufarm endpoint returned empty from this
+     environment (counts lost) and the flag was set BEFORE the
+     request, so failures never retried. Fixed: flag only on
+     success (Image onload / fetch ok), plus optional self-hosted
+     endpoint EP. Added worker.js + wrangler.toml (Cloudflare
+     Worker + KV, IST date buckets, GET /count?date=) for a
+     maker-owned counter — deploy steps in wrangler.toml comments.
+  4. Update tap dead: WebViewClient swallowed http(s) navigations
+     (returned true, started nothing). Now http(s) -> ACTION_VIEW
+     intent, and the banner link goes through new bridge
+     downloadUpdate() using DownloadManager (saves to Downloads,
+     completion notification, tap installs). Native dialog path
+     already used ACTION_VIEW, hence only the in-app link was dead.
+- Commit eb93657 pushed to Ryzentronz source ONLY. Per maker
+  standing rule (no Downloads/release pushes until he says):
+  new APK (sha256 9f7e1387...070c) built + verified locally in
+  projects/Ryzentronz/Ryzentronz.apk; /sdcard/Download still holds
+  v2.2 (b34c6af5...) untouched; no new GitHub release created.
+  Awaiting maker's word to push to Downloads/release.
+
 ## 2026-12-18 — Maker direction: NO update pushes to Downloads/Releases until maker says
 
 - Maker: "don't push any new update to download next time until
