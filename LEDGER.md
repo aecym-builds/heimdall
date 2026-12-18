@@ -2,6 +2,28 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: reminders test/exact buttons removed, smaller nav with sliding circle (main, Downloads replaced)
+
+- Maker screenshot: reminders panel had "Test in 1 min" +
+  "Exact alarms settings" buttons to remove; nav bar to shrink
+  with the selected circle fitting/moving inside it.
+- Applied on main: both buttons + their handlers + exact-alarm
+  hint text removed from the reminders panel (Allow
+  notifications kept). Bottom nav: 92px -> 78px bar, 68px
+  selected circle centred inside the bar and sliding between
+  tabs via #navThumb (static ::before indicator removed).
+- Caught at verification: the first regex-based button removal
+  over-ate adjacent code (syntax break, blank page in CDP
+  check). Repaired by restoring index.html from git and redoing
+  the edit line-by-line; per-block node --check + headless
+  Chromium/CDP verification (no exceptions, content renders,
+  login flex logged-out) passed before shipping. The broken
+  intermediate build that briefly reached Downloads was
+  immediately replaced with this verified build.
+- Commits 38bf680 (Ryzentronz) pushed; APK copied to
+  /sdcard/Download (sha256 d995b950...8894, identical local).
+  No new GitHub release (still v2.7) per maker push rule.
+
 ## 2026-12-18 — Maker word "push git": v2.7 released (raised nav)
 
 - Bumped main to versionCode 11 / 2.7 (CUR_VER synced), rebuilt +
