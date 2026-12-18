@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: notification tone didn't change → WAV + v3 channels; v2.5 pushed (maker word)
+
+- Maker: after the tone update the sound did not change (reminder
+  notifications themselves still arrived). Diagnosed: tone file
+  healthy (-15.9 dB mean, 0 dB peak); code correct. Likely causes:
+  channel sound immutability on existing installs and/or OEM
+  ignoring OGG sounds.
+- Fix in main (7ecaec1): tone re-encoded as WAV PCM mono,
+  loudness-normalised (+6 dB, limiter; mean -14.4 dB, max -0.1 dB),
+  channels bumped to reminders_v3 / updates_v3 (fresh channels pick
+  up the tone; old v2 channels keep default), legacy
+  WRITE_EXTERNAL_STORAGE maxSdk 28 for DownloadManager on old
+  Android, explicit hardwareAccelerated. Version 2.5 (code 9).
+- Maker said push: source pushed, GitHub release v2.5 created,
+  APK copied to /sdcard/Download (sha256 473125ab...ff9a,
+  identical everywhere):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.5
+
 ## 2026-12-18 — Maker bug: update download lands in Downloads with no in-app install offer, fixed in source (held)
 
 - Maker: tapping download uses the system DownloadManager and
