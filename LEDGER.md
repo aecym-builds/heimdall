@@ -2,6 +2,18 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: fixed APK pushed to Downloads + GitHub release v2.3 (aligned)
+
+- Maker noted Downloads had the fix but GitHub release did not.
+  Published v2.3 (versionCode 7, versionName 2.3 — first bump
+  attempt missed because the manifest was already 6/2.2; redone
+  correctly). Release asset, /sdcard/Download copy and local build
+  are hash-identical (sha256 cf8fcca6...5b2, 5,159,961 bytes):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.3
+- Contains the 4 diagnosed fixes (switch button removed,
+  first-resume permission, ping flag-on-success + worker counter,
+  in-app DownloadManager update path). Tester remains paused.
+
 ## 2026-12-18 — Maker-reported bugs diagnosed + fixed in main (built locally, NOT pushed to Downloads/release)
 
 - Maker: tester (switch) button still in normal app; notification
