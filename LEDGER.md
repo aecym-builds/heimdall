@@ -2,6 +2,18 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: raised nav bar so selected circle fits (main source, held)
+
+- Maker: "circle not fit so raise the bar". Bottom nav bar
+  raised 72px -> 92px; selected circle (78px) now sits centred
+  inside the bar (top 7px, content centred) instead of
+  overflowing/clipping its label. Screenshot proof updated
+  (order21nav-proof.png): Week icon+label fully inside the
+  black circle, Day list / Reminders beside it.
+- Ryzentronz a46a7cf pushed (source only). Per standing maker
+  rule NOT copied to /sdcard/Download and no new release until
+  maker says push.
+
 ## 2026-12-18 — Maker: bottom nav restyled to reference (style only) — held from Downloads/release
 
 - Maker supplied a WhatsApp-style bottom-nav reference: "same
