@@ -2,6 +2,27 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: reminder notifications still not firing → alarm-clock fix, v2.6 pushed (maker word)
+
+- Maker reported reminders still not notifying after the tone
+  update. Diagnosis: reminders used setAndAllowWhileIdle
+  (inexact, Doze-delayed minutes-to-hours) whenever exact-alarm
+  permission was unavailable — on most phones that reads as
+  "notification never came". Permission state was also invisible
+  in-app.
+- Fix (Ryzentronz, v2.6/code 10): reminders now schedule via
+  setAlarmClock (user-set times are Doze-exempt and need no
+  SCHEDULE_EXACT_ALARM permission), with exact -> inexact
+  fallbacks retained and all failures caught (never crash).
+  Bridge gained notifGranted/exactGranted/openExactSettings;
+  the reminders panel now shows permission/exact status with
+  fixer buttons (Allow notifications / Exact alarms settings /
+  Test in 1 min), including the Realme autostart/battery hint.
+- Maker said push: source pushed, GitHub release v2.6 created,
+  APK copied to /sdcard/Download (sha256 ad2e78c6...f528,
+  identical everywhere):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.6
+
 ## 2026-12-18 — Maker: notification tone didn't change → WAV + v3 channels; v2.5 pushed (maker word)
 
 - Maker: after the tone update the sound did not change (reminder
