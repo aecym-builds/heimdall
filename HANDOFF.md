@@ -239,3 +239,35 @@ Order 21: download symbol tap must respond: update check, banner or
 exact no-update text. Notification tap works, keep. All prior rules.
 Order 22 COMPLETE: main tester option complete remove, download
 symbol shifted to that place, tap works update check. All prior rules.
+Order 23 COMPLETE (one order, no correction orders after):
+Pull latest Ryzentronz main + Tester. Build MAIN v2.3.
+
+Root causes checked in live main index.html (commit 33070e2):
+1. CUR_VER='2.1' inside the v2.2 build, so update check always
+   reports "New version v2.2 available" and the banner never goes.
+2. The option beside download is switchBtn (⇄). It is still in
+   main index.html and shown when a user is logged in.
+
+Fix exactly:
+1. Remove switchBtn (⇄) completely from main: button, its display
+   logic, and its click handler. No tester/switch option anywhere
+   in main UI. Login persists as before; batches untouched.
+2. Move download symbol ⬇ into that rightmost place beside
+   brainwash. Tap on ⬇ ONLY runs update check. No automatic
+   update check, banner, or notification on app open (remove any
+   native auto-check from earlier orders).
+3. Set CUR_VER='2.3' to match this release tag v2.3. Banner hidden
+   by default. After ⬇ tap: newer release -> banner + notification,
+   tap notification/banner downloads APK with install prompt;
+   no newer release -> exact line: Nenu inka bunk kotaledhu
+   After updating to the latest version, banner must not show.
+4. Ping: once-only anonymous ping already in code (ryz_pinged).
+   Verify it fires once on first open; do not add a second ping.
+5. All prior rules stand: direct star R entry, no splash icon,
+   glass nav slide, reminders + permission 1st open, Welcome
+   Ryzentronian, no tutorial, zoom off, egg beside Unity.
+
+Proof or NO release: screenshot of header showing brainwash + ⬇
+only (no ⇄), screenshot after ⬇ tap showing exact no-update line
+on v2.3, grep proof switchBtn=0 and CUR_VER matches tag.
+Report in LEDGER with version, commit, proof.
