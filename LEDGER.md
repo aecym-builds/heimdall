@@ -2,6 +2,27 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker bug: update download lands in Downloads with no in-app install offer, fixed in source (held)
+
+- Maker: tapping download uses the system DownloadManager and
+  the finished APK just sits in Downloads; nothing inside the
+  app offers the install. Diagnosis: no DOWNLOAD_COMPLETE
+  receiver existed, so completion never surfaced in-app (a
+  Ryzentronz-new.apk from the maker's test tap is sitting in
+  /sdcard/Download as evidence).
+- Fix (Ryzentronz 62acb65, v2.4/code 8): bridge downloadUpdate
+  now saves download id + version; new DownloadCompleteReceiver
+  posts a tap-to-install notification (custom tone) on success
+  and clears state on failure; bridge getPendingUpdate/
+  installPending let the app banner offer
+  "Version X downloaded -> Install" on next open, firing the
+  package installer intent directly. No file-manager hunt.
+- Built + verified locally (sha256 2be0ee4c...f42761). Per
+  maker standing rule: NOT copied to /sdcard/Download and no
+  new release until maker says push. (Note: maker's Downloads
+  no longer holds Ryzentronz.apk — only Ryzentronz-new.apk
+  from his test tap was found there.)
+
 ## 2026-12-18 — Maker word "push": fixed build released as v2.4 + Downloads
 
 - Maker authorised the push. Bumped public app to
