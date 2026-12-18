@@ -271,3 +271,6 @@ Proof or NO release: screenshot of header showing brainwash + ⬇
 only (no ⇄), screenshot after ⬇ tap showing exact no-update line
 on v2.3, grep proof switchBtn=0 and CUR_VER matches tag.
 Report in LEDGER with version, commit, proof.
+Order 24 COMPLETE: widget polish, offline timetable cache, smooth
+optimisation all phones, low battery consumption. No class reminder.
+All prior rules. Proof or no release.
