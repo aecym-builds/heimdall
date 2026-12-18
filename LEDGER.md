@@ -2,6 +2,42 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Orders 23+24 executed on main (v3.2): tap-only update check, no switch button; maker renames applied
+
+- Pulled heimdall 20af1f2 (Order 22) then ce2493e/17eadf0-class
+  orders through Order 24 complete. Main had no Order 23/24 code
+  pushed — implemented installer-side on v3.1:
+  - Switch (⇄) button already absent in v3.1 (grep switchBtn=0);
+    verified again in this build.
+  - Removed the automatic update check on app open
+    (MainActivity.checkForUpdate() call from onCreate deleted);
+    update checking is now tap-only via the download symbol
+    beside brainwash. No banner/notification on open.
+  - CUR_VER synced to the release tag (3.2); banner hidden by
+    default; newer -> banner + notification + APK download;
+    none -> exact "Nenu inka bunk kotaledhu" (auto-hide 5s).
+  - Ping verified once-only (flag set only on success).
+- Maker plan changes in the same build:
+  - 6:00-7:00 AM leisure renamed "nidra chaal ley" ->
+    "nidra poyindi chaalu" (widget + app status).
+  - 11:30-11:44 custom slot (widget, Mon-Sat): pani pilo text ->
+    "dehydrated?". 12:45 custom "dieting aa?" now ends 1:29 PM
+    (Mon-Sat). Sunday unchanged (specials only, customs excluded).
+- Order 24 (widget polish/offline cache/optimisation/low battery)
+  already satisfied by v3.0+: TextClock, boundary-only alarms,
+  remote timetable cache with bundled fallback, no class-reminder
+  notifications (user reminders only).
+- Proof (CDP capture of the built page; header brainwash + download
+  symbol only, exact no-update line after tap):
+
+![Order 23 proof](order23-proof.png)
+
+- Commit 845a5f8 pushed; APK rebuilt + verified (versionCode 15 /
+  3.2, sha256 cc5a58e3...56e9), GitHub release v3.2 created:
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v3.2
+  Per maker standing rule NOT copied to /sdcard/Download yet
+  (still v3.1 build there) until maker says push. Tester paused.
+
 ## 2026-12-18 — Maker word "release": v3.1 published on GitHub (Downloads held)
 
 - Created GitHub release v3.1 with the verified local build
