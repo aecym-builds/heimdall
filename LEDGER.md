@@ -2,6 +2,18 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker word "push git": v2.7 released (raised nav)
+
+- Bumped main to versionCode 11 / 2.7 (CUR_VER synced), rebuilt +
+  verified, committed + pushed, created GitHub release v2.7 and
+  copied the identical APK to /sdcard/Download
+  (sha256 3427f066...bd0):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.7
+- Contents: WhatsApp-style floating pill bottom nav with raised
+  bar (92px) so the selected circle fits, on top of v2.6
+  (alarm-clock reminders, WAV tone on v3 channels, in-app
+  update install prompt, 5s no-update auto-hide).
+
 ## 2026-12-18 — Maker: raised nav bar so selected circle fits (main source, held)
 
 - Maker: "circle not fit so raise the bar". Bottom nav bar
