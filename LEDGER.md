@@ -10,7 +10,7 @@ Newest first. Every warden verdict and every install result lands here.
   nothing. Diagnosed first, then fixed (maker: "don't directly go
   for building first know wheres the wrong part" — diagnosis
   reported before this build):
-  1. Switch button = leftover ## testers login UI in public header.
+  1. Switch button = leftover tester login UI in public header.
      Removed button + handler + render visibility line (login
      itself persists). Verified 0 switchBtn hits in built index.
   2. Permission: onCreate request fires behind the entry splash /
