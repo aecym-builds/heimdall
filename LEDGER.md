@@ -2,6 +2,20 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker tone set as app notification sound (main source, held from Downloads/release)
+
+- Maker supplied a 2.0s MP3 as the custom notification tone.
+  Prepared res/raw/notification_tone.ogg (vorbis mono, 20,383
+  bytes; original upload untouched) and wired it into both
+  notification paths: reminders and app updates.
+- Channels bumped to reminders_v2 / updates_v2 with the tone set
+  on the channel (existing installs pick it up on next notify;
+  old channels keep the default sound). Builder setSound too
+  for pre-Oreo.
+- Built + verified locally (commit 9f9e459 pushed to
+  Ryzentronz source). Per maker standing rule: NOT copied to
+  /sdcard/Download and no new release until maker says push.
+
 ## 2026-12-18 — Maker bug: no-update banner stays forever, fixed in source (held)
 
 - Maker: the "Nenu inka bunk kotaledhu" banner after tapping
