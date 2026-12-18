@@ -2,6 +2,18 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker word "push git": v2.8 released (live-drag nav)
+
+- Bumped main to versionCode 12 / 2.8 (CUR_VER synced), rebuilt +
+  verified, committed + pushed, created GitHub release v2.8 and
+  copied the identical APK to /sdcard/Download
+  (sha256 1155866e...a3a):
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.8
+- Contents: live-drag bottom-nav circle (pointer capture, snap
+  on release), smaller 78px bar with circle fitting inside,
+  reminders cleaned (no Test/Exact buttons), on top of v2.6
+  alarm-clock reminders + WAV tone + in-app install prompt.
+
 ## 2026-12-18 — Maker: circle must move live while dragging the nav (main, held)
 
 - Maker: "can the circle can't move like live animation hovering
