@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: circle must move live while dragging the nav (main, held)
+
+- Maker: "can the circle can't move like live animation hovering
+  over nav bar when dragging". Root cause: old drag used passive
+  touch handlers — the page scroll stole the gesture, so the
+  circle never followed the finger (only slid on tap).
+- Fix (Ryzentronz 5598c12): pointer-capture drag on the bottom
+  nav (touch-action:none): circle follows the finger with no
+  transition while dragging (clamped to first/last tab centres),
+  snaps to the nearest tab on release and activates it; the
+  synthetic click after a drag is suppressed so Reminders does
+  not double-toggle. Verified via CDP touch simulation: thumb
+  tracked to 186px mid-drag between Week/Day, released onto
+  Day list (active=day). Source pushed only — Downloads/release
+  held per maker standing rule.
+
 ## 2026-12-18 — Maker: reminders test/exact buttons removed, smaller nav with sliding circle (main, Downloads replaced)
 
 - Maker screenshot: reminders panel had "Test in 1 min" +
