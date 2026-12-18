@@ -2,6 +2,17 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker word "release over git": v2.9 published (Downloads held)
+
+- Bumped main to versionCode 12 / 2.9 (CUR_VER synced), rebuilt +
+  verified, committed + pushed, created GitHub release v2.9:
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.9
+  Asset sha256 1211b9d0...fec5c (5,344,356 bytes), identical to
+  the local build. Contents: live-drag nav circle fix (touch
+  takeover prevented) on top of v2.8.
+- Per maker rule, /sdcard/Download/Ryzentronz.apk NOT updated
+  (still the v2.8 build, 1155866e...90a3a) until maker says.
+
 ## 2026-12-18 — Maker: no live circle movement when dragging nav, fixed in source (held)
 
 - Maker: dragging the circle in the nav bar showed no animation
