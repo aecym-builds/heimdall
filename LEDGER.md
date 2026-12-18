@@ -2,6 +2,17 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker bug: no-update banner stays forever, fixed in source (held)
+
+- Maker: the "Nenu inka bunk kotaledhu" banner after tapping
+  download never goes away. Fix: no-update (and error) branches
+  now auto-hide the banner after 5s (timer cleared when a newer
+  version banner shows, which stays until acted on).
+- Ryzentronz d8c46f0 pushed; APK rebuilt + verified locally
+  (sha256 9daa5fee...62aa). NOT copied to /sdcard/Download and
+  no new release, per maker's standing no-push rule — awaiting
+  his word to push.
+
 ## 2026-12-18 — Maker bug: in-app update tap downloads nothing, fixed in source (held from Downloads/release)
 
 - Maker: tapping download does not download inside the app.
