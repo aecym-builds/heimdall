@@ -2,6 +2,24 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: no live circle movement when dragging nav, fixed in source (held)
+
+- Maker: dragging the circle in the nav bar showed no animation
+  on device (worked in CDP synthetic touch). Diagnosis: passive
+  touch handlers + touch-action:none only on the nav container —
+  the finger actually lands on buttons/icons inside, whose
+  default touch-action lets the page scroll steal the gesture
+  (pointercancel) before the circle can follow.
+- Fix (Ryzentronz 2ca0e3e): touch-action:none on nav AND all
+  descendants; non-passive touchmove fallback sharing one snap
+  path with pointer events (preventDefault once dragging,
+  snap-to-nearest on release, synthetic click suppressed);
+  circle scales up slightly while dragging. CDP re-test:
+  thumb tracked finger mid-drag (186px, dragging class on),
+  snapped to Day list on release, no exceptions.
+- Source pushed only. Per maker standing rule NOT copied to
+  /sdcard/Download and no new release until maker says push.
+
 ## 2026-12-18 — Maker word "push git": v2.8 released (live-drag nav)
 
 - Bumped main to versionCode 12 / 2.8 (CUR_VER synced), rebuilt +
