@@ -2,6 +2,21 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker: stale update notification must clear itself after updating (fixed in source, held)
+
+- Maker: app still shows an old "version available" prompt after
+  updating; the app must know it has been updated and dismiss it.
+- Diagnosis: the native check compared only the release asset's
+  updated_at vs install time and never cancelled notification
+  9901, so a prompt posted by an older build lingered in the
+  shade indefinitely (and re-uploaded assets could re-trigger it).
+- Fix (Ryzentronz 81ed659, v3.1/code 14): the check is now
+  version-aware (latest tag vs installed versionName); when not
+  newer it cancels notification 9901 — so on the first launch
+  after updating, the stale prompt clears itself. Source pushed
+  only; per maker standing rule NOT copied to Downloads and no
+  new release until maker says push.
+
 ## 2026-12-18 — Maker word: implement all pending, push app in GitHub → v3.0 released (Downloads held)
 
 - Batch clinical roster (Dec 2026, maker screenshot): date->
