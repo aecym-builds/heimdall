@@ -2,6 +2,22 @@
 
 Newest first. Every warden verdict and every install result lands here.
 
+## 2026-12-18 — Maker word "push": fixed build released as v2.4 + Downloads
+
+- Maker authorised the push. Bumped public app to
+  versionCode 8 / versionName 2.4 (CUR_VER synced), rebuilt +
+  verified, committed + pushed, created GitHub release v2.4
+  and copied the identical APK to /sdcard/Download.
+  sha256 c0d3ff17...152 (5,180,522 bytes) matches local,
+  Downloads and release asset.
+  https://github.com/aecym-builds/Ryzentronz/releases/tag/v2.4
+- Contents: custom notification tone (reminders + updates),
+  in-app DownloadManager update path with browser fallback,
+  switch button removed, first-resume permission, ping
+  flag-on-success (+ self-host counter in repo), 5s no-update
+  auto-hide. Now tapping download on v2.3 finds v2.4; on v2.4
+  it correctly shows the exact no-update line.
+
 ## 2026-12-18 — Maker tone set as app notification sound (main source, held from Downloads/release)
 
 - Maker supplied a 2.0s MP3 as the custom notification tone.
