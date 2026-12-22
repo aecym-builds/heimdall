@@ -274,3 +274,13 @@ Report in LEDGER with version, commit, proof.
 Order 24 COMPLETE: widget polish, offline timetable cache, smooth
 optimisation all phones, low battery consumption. No class reminder.
 All prior rules. Proof or no release.
+Order 25 COMPLETE: install diagram-design skill.
+Verdict: NEW. No installed skill turns text/ideas into clean
+diagrams, flowcharts, maps, timelines. pixxer is pin design,
+not diagrams.
+Source: github.com/cathrynlavery/diagram-design (MIT, free).
+Install the skill folder into the usual skill locations so
+OpenCode can use it. No keys, no paid services.
+Proof: make one small test diagram (any simple flowchart),
+report the file path and skill folder line count in LEDGER.
+Register diagram-design in REGISTRY.md as active after proof.
