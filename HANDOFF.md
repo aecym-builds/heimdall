@@ -316,3 +316,16 @@ do not report, do not revive unless user re-orders.
 Update 2026-12-29: user turned the bridge back on and asked to finish
 the pending v4 checks; those ran and passed (see LEDGER.md). Checking
 closed; no new build or order revived.
+
+### 2026-12-29 — Order 29: AI Brain video with Reanimate skill
+
+Make a proper 20-second video of the AI Brain website using the Reanimate skill.
+
+- Brain link: https://withered-dream-f62f.uchihahattori07.workers.dev
+- Skill: github.com/NiazMorshed2007/reanimate — install it and use its capture workflow.
+- Use the website visuals exactly as they are. Do not change colours, layout, or design.
+- No screenshot slideshow. Proper animation capture only.
+- Show all 4 modes: Cortex, Andromeda, Genome, Singularity.
+- Show a tap opening a memory panel.
+- Output: 720x1280, 20 seconds, MP4.
+- Verify frame by frame before reporting. Report in LEDGER.md with the output path.
