@@ -307,3 +307,8 @@ On-device testing was stopped by the maker before the last few checks
 (`/batch`, `/crop`, `/scrub`, `expectGone`, coordinate-tap verify, item 10
 across restart are implemented and compiled, not yet device-verified).
 Companion-only scope from here; obsolete bridge/patch work is removed.
+
+### 2026-12-29 — Orders 25, 27, 28 DROPPED by user
+User dropped Order 25 (Diagram Design), Order 27 (CapCut 10
+projects), Order 28 (Vextor v4) on 2026-12-29. Do not build,
+do not report, do not revive unless user re-orders.
