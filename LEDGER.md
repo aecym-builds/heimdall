@@ -19,13 +19,18 @@ Newest first. Every warden verdict and every install result lands here.
   8. Tap verify: `expect*` / `expect` / `expectGone` → `verified` true/false, `verifyTimeout` (default 1500 ms), failure includes snapshot.
   9. `/state`: compact JSON — package/app, selected node, toggles, seq.
   10. Relay persistence: pending `/result` payloads in SharedPreferences (`relay_pending_results`, retried every loop) and last command/ai/at (`relay_last_*`); `/relay` exposes `pendingResults`.
-- Device checks run before further testing was dropped:
-  - `/health` → version 4, name Vextor; `/tree` 29 nodes all with UID; UID stable across reads (`1044d087-0`); `/tree?diff=1` no-change → added 0 / changed 0 / removed 0 / unchanged 29.
-  - tap by UID + `expectText` → `verified:true` (`verifyWaitedMs:212`); diff after tap → added 2 / changed 15 / removed 2.
-  - tap verify fail → `verified:false` in 411 ms with snapshot package + 3 hints; `wait_node` by text and by UID found; timeout (350 ms) → error in 379 ms with snapshot + 3 hints; `/state` passed.
-- Scope cleanup (2026-12-29): CapCut bridge/patch/editing work removed from repo history and local storage; repo and docs now cover only the Vextor companion app + phone-bridge relay. `aecym-builds/capcut-editing` repo contents emptied (repo deletion pending GitHub `delete_repo` scope).
-- Not device-verified before testing was dropped (code compiled and installed; `test_v4.py` ready): `/batch`, `/crop`, `/scrub`, `expectGone`, coordinate-tap verify, and item 10 across an app restart.
-
+- Device checks — complete 2026-12-29 with bridge back on (`test_v4.py` 20/20 PASS, plus expectGone and restart-persistence passes):
+  - `/health` → version 4, name Vextor, accessibility true; `/tree` 29 nodes all with UID; UID stable across reads (`1044d087-0`); `/tree?diff=1` no-change → added 0 / changed 0 / removed 0 / unchanged 29.
+  - tap by UID + `expectText` → `verified:true` (verifyWaitedMs 207); diff after tap → added 2 / changed 15 / removed 2.
+  - tap verify fail → `verified:false` in 357 ms with snapshot package + 3 hints; `wait_node` by text and by UID found (~14–15 ms); timeout (350 ms) → error in 510 ms with snapshot + 3 hints; `/state` compact (325 B).
+  - `/batch` 3 steps → succeeded 3 / failed 0 in 38 ms; 11 steps rejected: `batch max 10 steps (got 11)`.
+  - `/crop` on button bounds [60,713,1020,857], maxSide 200 → 200×30 PNG, 1283 bytes.
+  - `/scrub` distance 200 → `distancePx:200.0`, points 13; `/swipe` steps 4 → points 5, durationMs 200.
+  - coordinate `/tap` x=540 y=785 → `verified:true`, `verify:"tree_changed"` (verifyWaitedMs 52).
+  - `expectGone`: Show→Hide `verified:true` (246 ms), Hide→Show `verified:true` (241 ms); negative (node still present) → `verified:false` in 349 ms with snapshot + 3 hints.
+  - Item 10 relay persistence, end to end against a local mock Worker (127.0.0.1:18080, URL set via `/relay`): mock served command `{id:"t1",ai:"tester",cmd:"state"}` and returned HTTP 500 on `/result` → `/relay` `pendingResults:1`, `lastAi:"tester"`, `lastCommand:"state {}"`; after `am force-stop` (`/health` connection refused) and relaunch, `/relay` still showed `pendingResults:1`, `lastAi:"tester"`, `lastCommand:"state {}"`, `lastAt` preserved; mock switched to 200 → pending flushed exactly once (accepted id t1, ok true), `pendingResults:0`. Original Worker URL restored; relay on, polling true.
+  - Restart note: force-stop had dropped Vextor from `enabled_accessibility_services` (list held only ai.antigem's automation service); re-added with `settings put secure enabled_accessibility_services "ai.antigem/.data.automation.AutomationAccessibilityService:com.antigem.a11ybridge/com.antigem.a11ybridge.A11yService"` — service connected, `/health` accessibility true, both services enabled.
+- All 10 semantic-first items and the icon/rename are now device-verified.
 
 ## 2026-12-28 — Companion v3 + 3-AI phone bridge built and tested end to end; Doom server blocked on missing Tailscale
 

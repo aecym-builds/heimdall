@@ -303,9 +303,9 @@ over v3.
 Order 28 status 2026-12-29: companion v4 **Vextor** built, installed and
 `/health` confirmed (`"name":"Vextor","version":4`) with the new icon and
 renamed package label; semantic-first endpoints live (see LEDGER.md).
-On-device testing was stopped by the maker before the last few checks
-(`/batch`, `/crop`, `/scrub`, `expectGone`, coordinate-tap verify, item 10
-across restart are implemented and compiled, not yet device-verified).
+All v4 items were device-verified on 2026-12-29 with the bridge back on:
+`test_v4.py` 20/20 PASS, plus `expectGone` positive/negative and relay
+pending-result persistence across a force-stop/relaunch (see LEDGER.md).
 Companion-only scope from here; obsolete bridge/patch work is removed.
 
 ### 2026-12-29 — Orders 25, 27, 28 DROPPED by user
