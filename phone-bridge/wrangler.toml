@@ -1,0 +1,16 @@
+name = "phone-bridge"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Create the database first, then paste its id here:
+#   npx wrangler d1 create phone_bridge
+[[d1_databases]]
+binding = "DB"
+database_name = "phone_bridge"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+
+[vars]
+# commands per minute per AI key (one noisy AI cannot flood the phone)
+RATE_LIMIT = "30"
+# a command the phone does not pick up within this many ms is discarded
+EXPIRY_MS = "60000"
