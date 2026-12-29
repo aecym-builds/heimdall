@@ -23,6 +23,7 @@ Newest first. Every warden verdict and every install result lands here.
   - `/health` → version 4, name Vextor; `/tree` 29 nodes all with UID; UID stable across reads (`1044d087-0`); `/tree?diff=1` no-change → added 0 / changed 0 / removed 0 / unchanged 29.
   - tap by UID + `expectText` → `verified:true` (`verifyWaitedMs:212`); diff after tap → added 2 / changed 15 / removed 2.
   - tap verify fail → `verified:false` in 411 ms with snapshot package + 3 hints; `wait_node` by text and by UID found; timeout (350 ms) → error in 379 ms with snapshot + 3 hints; `/state` passed.
+- Scope cleanup (2026-12-29): CapCut bridge/patch/editing work removed from repo history and local storage; repo and docs now cover only the Vextor companion app + phone-bridge relay. `aecym-builds/capcut-editing` repo contents emptied (repo deletion pending GitHub `delete_repo` scope).
 - Not device-verified before testing was dropped (code compiled and installed; `test_v4.py` ready): `/batch`, `/crop`, `/scrub`, `expectGone`, coordinate-tap verify, and item 10 across an app restart.
 
 
