@@ -312,3 +312,7 @@ Companion-only scope from here; obsolete bridge/patch work is removed.
 User dropped Order 25 (Diagram Design), Order 27 (CapCut 10
 projects), Order 28 (Vextor v4) on 2026-12-29. Do not build,
 do not report, do not revive unless user re-orders.
+
+Update 2026-12-29: user turned the bridge back on and asked to finish
+the pending v4 checks; those ran and passed (see LEDGER.md). Checking
+closed; no new build or order revived.
