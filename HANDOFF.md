@@ -329,3 +329,32 @@ Make a proper 20-second video of the AI Brain website using the Reanimate skill.
 - Show a tap opening a memory panel.
 - Output: 720x1280, 20 seconds, MP4.
 - Verify frame by frame before reporting. Report in LEDGER.md with the output path.
+
+## Order 30 — Ryzentronz January 2027 clinicals update (corrected)
+
+Update Ryzentronz (aecym-builds/Ryzentronz) for January 2027.
+Clinicals only change. Time 9:30-11:30 AM on clinic days below.
+Show clinical teacher/Camp by the user's selected batch:
+A (1-22), B (23-45), C (46-68), D (69-91).
+Jan 14, 15, 26 have NO clinicals (holidays) — do not show clinicals those days.
+Keep all other classes, UI, widget, animations exactly as-is.
+No class reminder. Compile APK, update release/latest link, report version.
+
+Date | A | B | C | D
+2027-01-04 | Jayanthi mam | Nagasree mam | Camp | Camp
+2027-01-05 | Veerendra sir | Priyanka mam | Sahithi mam | Suchitra mam
+2027-01-07 | Sravya mam | Shamna mam | Suchitra mam | Rahena mam
+2027-01-08 | Jayanthi mam | Praveen sir | Priyanka mam | Rahena mam
+2027-01-11 | Camp | Camp | Nagasree mam | Jayanthi mam
+2027-01-12 | Suchitra mam | Veerendra sir | Priyanka mam | Sahithi mam
+2027-01-18 | Nagasree mam | Jayanthi mam | Camp | Camp
+2027-01-19 | Sahithi mam | Suchitra mam | Veerendra sir | Priyanka mam
+2027-01-21 | Suchitra mam | Rahena mam | Sravya mam | Shamna mam
+2027-01-22 | Priyanka mam | Rahena mam | Jayanthi mam | Praveen sir
+2027-01-25 | Camp | Camp | Jayanthi mam | Nagasree mam
+2027-01-28 | Shamna mam | Suchitra mam | Rahena mam | Sravya mam
+2027-01-29 | Praveen sir | Priyanka mam | Rahena mam | Jayanthi mam
+
+Verify: Jan 4 batch A shows Jayanthi mam, batch C shows Camp;
+Jan 14/15/26 no clinicals; Jan 29 batch D shows Jayanthi mam.
+Screenshot proof.
