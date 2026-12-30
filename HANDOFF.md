@@ -45,45 +45,6 @@ recorded in the vid-pipeline inventory. Re-run the smallest render.
 Report exactly what printed in LEDGER.md. Restore **active** if
 proven; if the patch cannot be re-applied, state why.
 
-### 2026-12-13 — Order 5: CapCut AI Bridge — decision requested (second opinion)
-
-Verifier is forwarding this session's state for a verdict. The maker asked
-"send this to heimdall" after I stopped a build. Facts, not a verdict:
-
-- Goal: link CapCut (Android, com.lemon.lvoverseas) to this AI. Achieved via
-  a Morphe patch bundle (AI Bridge + Remove update popup; provider popup patch
-  isolated — it killed editor import in v7, excluded in current build) that
-  injects a localhost generic bridge (127.0.0.1:39217) into CapCut.
-  Generic primitives live: ping, screen/buttons read (with cx,cy), tap by name,
-  tapxy, swipe, type, key, back, wait, launch w/ MediaStore URI resolve.
-- Working build: CapCut 20.4.0, bridge v6. Proven on device: editor import
-  from a clip, all 12 editor tool taps, screen text read. Client:
-  ~/projects/capcut-ai-bridge/capcut_ai.py + explore_tools.py.
-- Blocked: adding text/captions via UI. The text field is a custom
-  InfoStickerEditorView that ignores synthetic key/paste events; tap-by-name
-  on "Add text" crashed the process once, tapxy works. A file-primitive
-  build (draft JSON) was started, then stopped: drafts are in CapCut's private
-  sandbox, the format is a moving target, and a sample draft still needs the
-  maker to tap/type in the UI — so it does not remove their involvement.
-- 20.5.0 build from the maker's APKMirror .apkm exists but home taps crash
-  (density-split resources); maker chose to revert to the older working build.
-  Paid-feature unlock was requested and refused (no Pro bypass included).
-- Files: ~/projects/capcut-ai-bridge/{README-RE.md,FEATURE-STUDY.md,
-  EVALUATION-aseem-edit.md,LEDGER.md,patches-1.0.0.mpp,capcut_ai.py}.
-  Morphe patch source: ~/projects/capcut-morphe-patches.
-
-Request: issue a verdict — (a) register this bridge/Morphe toolchain as NEW
-in REGISTRY.md (no installed skill patches APKs or drives CapCut), or (b) park
-it as project-specific tooling, and decide the open build question: finish the
-file-primitive build or keep the current clip-sender build as-is. Log the
-verdict in LEDGER.md. Nothing was installed by this handoff.
-
-### Order 5 — CLOSED 2026-12-13
-
-Verdict issued in LEDGER.md: registered NEW in REGISTRY.md
-(capcut-ai-bridge, active); keep current build, file-primitive
-build stays stopped.
-
 ### Order 6 — Ryzentronz APK build + release (2026-12-15)
 
 Maker's timetable widget app: github.com/aecym-builds/Ryzentronz (Java
@@ -285,137 +246,86 @@ Proof: make one small test diagram (any simple flowchart),
 report the file path and skill folder line count in LEDGER.
 Register diagram-design in REGISTRY.md as active after proof.
 
-Order 26 COMPLETE (one order, no corrections after): CapCut companion
-gesture layer. Phone-only, Shizuku + Accessibility. Timeline scrolling
-fails because basic `input swipe` is too robotic. Add smooth MotionEvent
-injection to the companion app / CapCut AI bridge project:
+### Order 28 — Tailscale install + Doom bind, then close the relay diagnostic (2026-12-28)
 
-1. Dependencies: dev.rikka.shizuku:api:13.1.5 and
-   dev.rikka.shizuku:provider:13.1.5. Manifest: ShizukuProvider with
-   authorities ${applicationId}.shizuku, multiprocess=false,
-   exported=true, permission INTERACT_ACROSS_USERS_FULL.
-2. AIDL IGestureService: swipe(x1,y1,x2,y2,durationMs,screenW),
-   pinch(cx,cy,startDist,endDist,durationMs,screenW),
-   destroy() = 16777115.
-3. GestureService : IGestureService.Stub() runs INSIDE the Shizuku
-   UserService (shell process) — injection does not work from the app
-   process. Get IInputManager by reflection: ServiceManager.getService
-   ("input"), then android.hardware.input.IInputManager$Stub.asInterface.
-   injectInputEvent(event, 0), recycle after.
-4. swipe: clamp both x values to 15%–85% of screen width (avoid edge
-   Back gesture). ACTION_DOWN, then ACTION_MOVE every ~12ms with
-   smoothstep easing t*t*(3-2t) interpolation, then ACTION_UP.
-   MotionEvent.obtain with PointerProperties (TOOL_TYPE_FINGER),
-   PointerCoords pressure=1 size=1, source SOURCE_TOUCHSCREEN.
-5. pinch: two pointers at cx±dist/2 (x clamped 15%–85%). ACTION_DOWN
-   (pointer 0), ACTION_POINTER_DOWN (index 1 shifted), ACTION_MOVE
-   steps every ~12ms easing startDist->endDist, ACTION_POINTER_UP
-   (index 1), ACTION_UP (pointer 0).
-6. App side: Shizuku.UserServiceArgs(ComponentName(pkg,
-   GestureService)), daemon(false), processNameSuffix("gesture"),
-   version(1); bindUserService; call swipe/pinch only on a background
-   thread. Request Shizuku permission first if not granted.
-7. Keep it simple, single CapCut version target, no rebuild-per-feature:
-   generic swipe/pinch primitives only.
+Companion is now **v3** (was v2) with two new transports; full detail,
+exact test output and the wire format are in LEDGER.md and
+`phone-bridge/CONTRACT.md`. Built and proven: loopback API, the 8765
+Doom server (auth, routing, fail-closed bind policy) and the Worker
+relay end to end — a real tap executed by the phone and returned as
+`{"text":"Refresh status","x":705,"y":2295,"method":"action_click"}`.
 
-Proof or report failure exactly: in CapCut, slow timeline swipe
-(0.75W -> 0.25W at timeline height, 600ms) scrolls smoothly; then
-pinch (200 -> 600, 400ms) zooms the timeline. Report result, files
-changed, and any exact error in LEDGER.md.
+Three things remain, in order:
 
-Order 27 COMPLETE (one order, no corrections after): run the 10-project
-CapCut function audit with exactly 5 footages. Each footage is used for
-exactly 2 projects — do not add more footage, do not reuse one footage
-for a third project. Footage is supplied by the maker on device;
-audio and voice are separate assets, not footage.
+1. **Install Tailscale on the phone** — *user action, not installable by
+   the agent.* No `tailscale0` interface exists, so the Doom server
+   refuses to start (`no Tailscale interface (tailscale0) - Doom server
+   NOT started`). After it is installed and signed in: tap **Refresh
+   status** in the Vextor app, or
+   `POST /doom_bind {"ip":"auto"}` on 127.0.0.1:39218. Then verify
+   `GET /health` on the Tailscale IP:8765 returns
+   `"doomServer":8765` and a non-empty `doomBind`. Report the Tailscale
+   IP in LEDGER.md. Never bind `0.0.0.0`, never a carrier address —
+   `/doom_bind` refuses anything that is not loopback or a tailscale
+   address, and that check must stay.
 
-Footages:
-A. Long train-station clip (~4 min, landscape)
-B. Night-drive action clip (Kolkata streets, fast motion)
-C. Train-in-city slow-motion clip (~1 min)
-D. Vertical night-train clip (9:16)
-E. Foggy train + full-moon photo (still image)
-Separate assets: Montagem Alquimia audio file; 1-minute voice-line
-audio (48s narration, "The last train to nowhere... Next stop: yours").
+2. **Close the open diagnostic.** An external AI reported *"command
+   reached, but the phone sent no result."* Not isolated yet. Run
+   `phone-bridge/CONTRACT.md` step A —
+   `curl -s -H "X-Bridge-Token: <loopback token>" http://127.0.0.1:39218/relay`
+   — and read `lastError` / `lastAt`. Non-empty `lastError` means the
+   phone failed to POST; empty with `lastAt > 0` means it posted and the
+   Worker rejected it. Then step B, `GET /log`: status stuck `pending`
+   means the `/poll` response shape did not match §2 of the contract
+   (must be the flat `{id, ai, cmd, params}` object). Report the exact
+   line in LEDGER.md.
 
-Mapping — which footage for what:
-1. Import/setup — Footage A. Import A + Alquimia audio, set 9:16,
-   confirm both land on the timeline.
-2. Timeline nav — Footage A again. Scrub playhead to 0:22 and 0:30
-   with the companion gesture layer; report tvPlayProgress reached.
-3. Cutting — Footage B. Split on the strongest motion/beat points;
-   report exact split timestamps.
-4. Speed/curve — Footage C. Slow-mo before a pass, speed ramp after;
-   report curve values used.
-5. Text/captions — Footage D. Add "THE LAST TRAIN TO NOWHERE" then
-   "NEXT STOP: YOURS", Anton-style bold text, purple/blue glow attempt;
-   report if font/style is offline- or Pro-gated, exactly.
-6. Filters/adjust — Footage C again. Glow filter + auto-grade,
-   before/after frame paths as proof.
-7. Audio panel — Footage E (photo as visual) + voice-line audio +
-   Alquimia under it at lower volume. Report volume levels set.
-8. Overlay/stickers/background — Footage E again. Photo as background,
-   one moon/sticker overlay placed and scaled; report node proof.
-9. Effects/transitions — Footage B again. Flash, shake, RGB-split
-   attempts between cuts; report each as applied or Pro-gated, exactly.
-10. Export — Footage D again. Export 1080x1920 at the highest fps the
-    UI actually offers; report fps found, file path, size, duration.
+3. **Deploy the Worker for real** — `phone-bridge/DEPLOY.md`. Needs the
+   user's Cloudflare login; no key is committed to this repo. Secrets are
+   `DOOM_KEY`, `CHATGPT_KEY`, `CLAUDE_KEY` (make these up, one per AI so
+   each revokes alone) and `PHONE_SECRET` (**copy it from the app's
+   *Copy phone secret* button** — it must match what the phone already
+   holds). Never print any of them in chat or logs.
 
-Rules: single CapCut version target (20.7.0 bridge v9 + companion v2).
-No paid-feature unlock attempts. If a function is gated or missing,
-report the exact gate/error — do not fake success, do not substitute
-a different footage to make a project pass.
-Proof: one exported file per project (10 files) or an exact failure
-line per project, all reported in LEDGER.md with footage letter,
-project number, and verification result.
+Companion build/install note for whoever picks this up: `pm install`
+fails from this sandbox (`system server has no access to read file`),
+and `/data/local/tmp` is not writable. Use
+`adb -s 127.0.0.1:5555 install -r out/a11y-bridge-v3.apk`, which works.
 
-Order 27 prompts (one per footage, paste as-is):
-A (long train station): "CapCut projects 1+2: Import this clip +
-Montagem Alquimia audio, set 9:16. Then scrub the timeline playhead
-to 0:22 and 0:30 using smooth gestures. Report tvPlayProgress
-reached at both points."
-B (night drive action): "CapCut projects 3+9: Split this clip on the
-strongest motion/beat points, report exact split timestamps. Then add
-flash, shake and RGB-split between cuts — report each as applied or
-Pro-gated, exactly."
-C (train slow motion): "CapCut projects 4+6: Add slow-mo before the
-train pass and a speed ramp after, report curve values. Then apply
-Glow filter + auto-grade, save before/after frames as proof."
-D (vertical night train): "CapCut projects 5+10: Add text 'THE LAST
-TRAIN TO NOWHERE' then 'NEXT STOP: YOURS', bold Anton-style with
-purple/blue glow — report if font/style is gated. Then export
-1080x1920 at the highest fps offered, report fps, path, size."
-E (foggy train photo): "CapCut projects 7+8: Use this photo as the
-visual with the voice-line audio on top and Montagem Alquimia
-underneath at lower volume, report volume levels. Then set the photo
-as background and place one moon overlay, scaled, with node proof."
+Order 28 addendum (2026-12-29): app name for this version is
+**Vextor**. Launcher label "Vextor", icon: green branching tree canopy, black horned silhouette with
+glowing green eyes on throne, dark green mist, tentacle curves,
+rounded square, no text (user supplied reference pic, draft
+approved; binary icon not in repo, recreate from this spec or ask
+user for the pic). Keep package id unchanged so upgrade installs
+over v3.
 
-## Order 30 — Ryzentronz January 2027 clinicals update
+Order 28 status 2026-12-29: companion v4 **Vextor** built, installed and
+`/health` confirmed (`"name":"Vextor","version":4`) with the new icon and
+renamed package label; semantic-first endpoints live (see LEDGER.md).
+All v4 items were device-verified on 2026-12-29 with the bridge back on:
+`test_v4.py` 20/20 PASS, plus `expectGone` positive/negative and relay
+pending-result persistence across a force-stop/relaunch (see LEDGER.md).
+Companion-only scope from here; obsolete bridge/patch work is removed.
 
-Update Ryzentronz (aecym-builds/Ryzentronz) for January 2027.
-Clinicals only change. Time 9:30-11:30 AM on clinic days below.
-Show clinical teacher/Camp by the user's selected batch:
-A (1-22), B (23-45), C (46-68), D (69-91).
-Keep all other classes, UI, widget, animations exactly as-is.
-No class reminder. Compile APK, update release/latest link, report version.
+### 2026-12-29 — Orders 25, 27, 28 DROPPED by user
+User dropped Order 25 (Diagram Design), Order 27 (CapCut 10
+projects), Order 28 (Vextor v4) on 2026-12-29. Do not build,
+do not report, do not revive unless user re-orders.
 
-Date | A | B | C | D
-2027-01-04 | Jayanthi mam | Nagasree mam | Camp | Camp
-2027-01-05 | Veerendra sir | Priyanka mam | Sahithi mam | Suchitra mam
-2027-01-07 | Sravya mam | Shamna mam | Suchitra mam | Rahena mam
-2027-01-08 | Jayanthi mam | Praveen sir | Priyanka mam | Rahena mam
-2027-01-11 | Camp | Camp | Nagasree mam | Jayanthi mam
-2027-01-12 | Suchitra mam | Veerendra sir | Priyanka mam | Sahithi mam
-2027-01-14 | Rahena mam | Sravya mam | Shamna mam | Suchitra mam
-2027-01-15 | Rahena mam | Jayanthi mam | Praveen sir | Priyanka mam
-2027-01-18 | Nagasree mam | Jayanthi mam | Camp | Camp
-2027-01-19 | Sahithi mam | Suchitra mam | Veerendra sir | Priyanka mam
-2027-01-21 | Suchitra mam | Rahena mam | Sravya mam | Shamna mam
-2027-01-22 | Priyanka mam | Rahena mam | Jayanthi mam | Praveen sir
-2027-01-25 | Camp | Camp | Jayanthi mam | Nagasree mam
-2027-01-26 | Priyanka mam | Sahithi mam | Suchitra mam | Veerendra sir
-2027-01-28 | Shamna mam | Suchitra mam | Rahena mam | Sravya mam
-2027-01-29 | Praveen sir | Priyanka mam | Rahena mam | Jayanthi mam
+Update 2026-12-29: user turned the bridge back on and asked to finish
+the pending v4 checks; those ran and passed (see LEDGER.md). Checking
+closed; no new build or order revived.
 
-Verify: Jan 4 batch A shows Jayanthi mam, batch C shows Camp;
-Jan 29 batch D shows Jayanthi mam. Screenshot proof.
+### 2026-12-29 — Order 29: AI Brain video with Reanimate skill
+
+Make a proper 20-second video of the AI Brain website using the Reanimate skill.
+
+- Brain link: https://withered-dream-f62f.uchihahattori07.workers.dev
+- Skill: github.com/NiazMorshed2007/reanimate — install it and use its capture workflow.
+- Use the website visuals exactly as they are. Do not change colours, layout, or design.
+- No screenshot slideshow. Proper animation capture only.
+- Show all 4 modes: Cortex, Andromeda, Genome, Singularity.
+- Show a tap opening a memory panel.
+- Output: 720x1280, 20 seconds, MP4.
+- Verify frame by frame before reporting. Report in LEDGER.md with the output path.
