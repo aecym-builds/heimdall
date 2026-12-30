@@ -3,6 +3,15 @@
 Newest first. Every warden verdict and every install result lands here.
 
 
+## 2026-12-30 — Order 30: Ryzentronz Tester Jan 2027 clinicals built, in Downloads
+
+- Pulled Order 30 (corrected, `b138135`): Jan 2027 clinicals only change, 9:30–11:30 AM, teacher/Camp by login batch A (1–22) / B (23–45) / C (46–68) / D (69–91); Jan 14/15/26 holidays = no clinicals; all other classes/UI/widget/animations unchanged; no class reminder.
+- Applied to **Ryzentronz-Tester only** (`5b68dfa`): `index.html` gained date-specific clinicals (`JAN27_CLIN` 13 clinic days + `itemsFor(day,ds)`); any other Jan 2027 day shows no clinicals, non-Jan months unchanged. Public Ryzentronz untouched.
+- Verified: 18/18 Node logic checks (Jan 4 A = Dr. Jayanthi Madam, Jan 4 C = Camp, Jan 29 D = Dr. Jayanthi Madam, Jan 14/15/26 + Jan 1 = none, Feb/Dec generic unchanged) and headless-CDP screenshots — proof `order30-proof.png` (Jan 4 Batch A day view, Clinicals NOW at 10:00).
+- Build: `RyzentronzTester.apk` 5,159,920 bytes, `sha256: b5bcb027e86770e881ec4d9a74180656bc149e82ee73831d1b23f9ced43e44a3`, apksigner cert `dd763e…97b2` matches live tester (updates in place). Copied to `/sdcard/Download/RyzentronzTester.apk` (sha match); Tester `v1.0-test` release refreshed.
+- Note: Jan Mondays now end clinicals at 11:30 AM per order (was 12:45 PM Camp/Clinicals), leaving an 11:30 AM–1:30 PM gap before Pathology; flagging in case maker wants Monday kept till 12:45.
+- Env fixes en route (local, uncommitted): restored `debug.jks` from `Ryzentronz-signing-backup`; SDK `d8`/`zipalign` stubs in build-tools 36.0.0 shimmed to real jar/Termux binaries.
+
 ## 2026-12-29 — Companion v4 "Vextor" built, installed; semantic-first endpoints
 
 - Renamed to **Vextor** (launcher label, app title, notification); package `com.antigem.a11ybridge` unchanged so it upgrades over v3. versionCode 4 / versionName 4.0, APK `apk/a11y-bridge-v4.apk`. Installed with `adb -s 127.0.0.1:5555 install -r out/a11y-bridge-v4.apk`; `GET /health` → `"name":"Vextor","version":4`.
